@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../public/css/index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <title>OralDentist</title>
+    <style>
+        body,
+        html {
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+        }
+
+        section {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+
+        #canvas3d {
+            width: 100%;
+            height: 500px;
+            display: block;
+        }
+
+        .section-heading {
+            font-size: 2.5rem;
+            margin-top: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Topbar -->
+    <div class="topbar" id="topbar">
+        <div class="wrapper">
+            <div class="left">
+                <a href="../index.html">ANA SAYFA</a>
+
+                <!-- Hizmetler Dropdown -->
+                <div class="dropdown">
+                    <a href="#services" class="dropbtn">HİZMETLER</a>
+                    <div class="dropdown-content">
+                        <a href="pedodonti.html">Pedodonti</a>
+
+                        <a href="implant.html">İmplant</a>
+                        <a href="ortodonti.html">Ortodonti</a>
+                        <a href="endodonti.html">Endodonti</a>
+                        <a href="estetik.html">Diş Estetiği</a>
+                        <a href="periodonti.html">Periodonti</a>
+                        <a href="cene.html">Çene Cerrahisi</a>
+                    </div>
+                </div>
+            </div>
+            <div class="center">
+                <img src="../public/img/logo.png" alt="logo">
+            </div>
+            <div class="right">
+                <a href="../index.html#team">KADRO</a>
+                <a href="contact.html">İLETİŞİM</a>
+            </div>
+        </div>
+    </div>
+    <button class="menu-toggle" id="menuToggle">
+        <i class="fa-solid fa-bars"></i>
+    </button>
+
+
+
+
+    <section class="implant-section">
+        <!-- SOL: Before After Slider -->
+        <div class="implant-slider">
+            <div id="container" aria-label="Before and after image slider">
+                <div class="img-wrapper">
+                    <img src="../public/img/estetikbefore.png" alt="Before">
+                </div>
+                <div class="img-wrapper">
+                    <img src="../public/img/estetikafter.png" alt="After">
+                </div>
+                <div id="line"></div>
+                <input id="slider" type="range" min="0" max="100" value="50">
+            </div>
+        </div>
+
+        <!-- SAĞ: Yazı Alanı -->
+        <div class="implant-text">
+            <h5>Diş Estetiği</h5>
+            <h2>Gülüş Estetiği Tedavisi</h2>
+            <p>
+                Gülüş, insanların karşısındakine bıraktığı ilk izlenimdir. Estetik ve sağlıklı bir gülüş, özgüveni
+                artırır, sosyal ilişkileri güçlendirir ve kişinin kendini daha iyi hissetmesini sağlar. Gülüş estetiği,
+                dişlerin, diş etlerinin ve dudakların uyum içinde değerlendirilerek kişiye özel tasarlanan estetik
+                çözümleri kapsar.
+            </p>
+            <h2>Gülüş Estetiği Nedir?</h2>
+            <p>
+                Gülüş estetiği, yalnızca dişlerin beyazlatılması veya hizalanması değil; yüz şekli, dudak yapısı,
+                dişlerin boyutu, diş etlerinin görünürlüğü gibi pek çok faktörün birlikte analiz edilmesiyle ortaya
+                çıkar. Amaç, kişiye en doğal, en estetik ve en sağlıklı gülüşü kazandırmaktır.
+    </section>
+
+
+
+
+
+
+
+    <div class="containere">
+        <div class="slide">
+            <div class="item" style="
+              background-image: url('../public/img/porselen.jpg');
+            ">
+                <div class="content">
+                    <div class="name">Porselen Laminalar</div>
+                    <div class="des">
+
+                        Porselen laminalar, gülüş hattında yer alan dişlerin yalnızca ön bölgelerini kapsayacak şekilde
+                        hazırlanan özel diş protezleridir. Doğal diş dokusuna uyumlu çeşitli dayanıklılık özelliklerine
+                        sahip porselenlerle hazırlanarak dişin mevcut dokularının ön bölgeden desteklenmesini sağlar.
+                        Uygulanacağı alanda çeşitli deformasyonların tedavi edilmesine ya da dişlerin form, şekil ve
+                        renk özelliklerinin anlamlı bir şekilde düzenlenmesine imkan tanır. Uygun tedavi planıyla
+                        birlikte kişiye özgü tasarımların planlanması sayesinde mevcut estetik özellikler sürdürülebilir
+                        ya da kişiye estetik yeni bir gülüş profili kazandırılabilir. </div>
+                </div>
+                <button class="detay-btn" data-modal="modal1">Detay</button>
+            </div>
+
+            <div class="item" style="
+            background-image: url('../public/img/disbeyazlatma.jpg');
+          ">
+                <div class="content">
+                    <div class="name">Diş beyazlatma</div>
+                    <div class="des">
+                        Diş beyazlatma işlemleri, dişlerin daha açık bir renk tonuna ulaşması için hekimlerinin
+                        kontrolünde uygulanan ağartma işlemleri olarak tanımlanır. Kişinin tedavi ihtiyacına bağlı
+                        olarak çeşitli uygulama alternatifleri tercih edilebilir. Dişlerin renk tonunda açılma
+                        sağlanması istendiğinde ev tipi ya da ofis tipi beyazlatma uygulamaları planlanabilir. Lokal
+                        olarak dişin iç bölgesinde gelişen renklenmelerin tedavisi için tek diş beyazlatma
+                        uygulamaları tercih edilebilir.<br>
+                        Diş beyazlatma, kanal tedavisine bağlı renklenmelerin giderilmesi için dişin iç yüzeyine
+                        beyazlatıcı jel uygulanır. Önce mevcut dolgu çıkarılır, jel dişe yerleştirilir ve
+                        geçici dolgu ile kapatılır.3 gün aralıklarla yapılan kontrollerde renk değişimi
+                        izlenir. İstenen tona ulaşıldığında jel çıkarılır, temizlik yapılır ve kalıcı dolgu ile tedavi
+                        tamamlanır. </div>
+                </div>
+                <button class="detay-btn" data-modal="modal2">Detay</button>
+            </div>
+
+            <div class="item" style="
+             background-image: url('../public/img/zirkonyum.jpg');
+             ">
+                <div class="content">
+                    <div class="name">Zirkon Kaplamalar</div>
+                    <div class="des">
+
+                        Dişlere yüksek oranda yük gelmesine neden olan etkenler, ağız ve diş sağlığının sürdürülmesini
+                        zorlaştırabilir. Ağız sağlığının bozulmasıyla birlikte yüklere yüksek oranda maruz kalan
+                        dişlerin dokularının çeşitli nedenlerle desteklenmesine ihtiyaç duyulabilir. Ancak gelen mevcut
+                        kuvvetler pek çok tedavi uygulamasının sağlıklı bir şekilde uygulanabilmesine engel olabilir.
+                        Zirkon kaplamalar, beyaz renk tonundaki özel bir metal olan zirkonyum elementinin kullanılması
+                        ile hazırlanan diş protezleridir. Bu uygulamalar, dokuların desteklenmesine ihtiyaç duyulan
+                        durumlarda yüksek dayanıklılığa sahip protezlerde tercih edilir. Bu kapsamda kullanılan metal
+                        alt yapılı ya da tam metal geleneksel protezler yerine uygulanabilir estetik bir alternatif
+                        sunar. </div>
+                </div>
+                <button class="detay-btn" data-modal="modal3">Detay</button>
+            </div>
+
+            <div class="item" style="
+               background-image: url('../public/img/tas.jpg');
+               ">
+                <div class="content">
+                    <div class="name">Diş Taşı temizliği</div>
+                    <div class="des">
+                        Diş taşı, halk arasında tartar olarak bilinen, diş üzerinde zaman içinde biriken bakterilerin
+                        temizlenmemesi sonucu oluşan bakteri yığınıdır. Uzun süre bakım yapılmayan ve fırçalanmayan
+                        dişlerde bakteri yığınları sebebiyle tartar
+                        görülmesi kesindir. Bazı durumlarda düzenli bakım ve fırçalama da diş taşını engellemeyebilir.
+                        Dişlerinizi ne kadar fırçalarsanız fırçalayın bakteri oluşumunu engelleyemeyebilirsiniz. Diş
+                        taşını önlemenin en etkili yolu periyodik olarak diş taşı temizliği yaptırmaktır.
+                        Bu işlemde, dişe zarar vermekten kaçınmak için profesyonel ultrasonik cihazlar ve uygun el
+                        aletleri kullanılır. Bu uygulama sırasında diş minesine zarar verilmez. Tartarı temizlerken
+                        hava, su ve temizlik ürünleri de kullanılır.
+                    </div>
+                </div>
+                <button class="detay-btn" data-modal="modal4">Detay</button>
+            </div>
+        </div>
+        <div class="button">
+            <button class="next">◁</button>
+            <button class="prev">▷</button>
+
+        </div>
+    </div>
+
+    <!-- Modal 1 -->
+    <div id="modal1" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+
+            <h3>Porselen Laminalar Hangi Durumlarda Uygulanabilir?</h3>
+            <p>Dişin ön yüzeylerinde gözlenen aşınma problemleri dolayısıyla kaybedilen dokuların geri kazanılması
+                amacıyla uygulanabilir.<br><br>
+                Diş yüzeyindeki çatlakların ilerlemesini önlemek ve neden olduğu hassasiyetleri ortadan kaldırmak
+                amacıyla tercih edilebilir.<br><br>
+                Diş kırıklarında, doku kaybının meydana geldiği bölgeye ve kaybedilen doku miktarına bağlı olarak tedavi
+                ihtiyacını karşılayabilir.</p>
+
+            <h3>Porselen Laminalar Hangi Durumlarda Uygulanamaz?</h3>
+            <p>Porselen laminalar, uygulandıkları dişlerde dayanıklılık özelliklerini önemli oranda artırsa da ilgili
+                dişlere yüksek şiddette orantısız yükler gelmesini uzun süre tolere edemez. Dişe gelen yüklerde
+                dengesizlik, alt çenenin baş başa kapanma göstermesi ya da önde konumlanması durumda gözlenebilir. Bunun
+                yanı sıra diş sıkma, tırnak yeme ya da kalem ısırma gibi alışkanlıkların gelişmesi sonucunda da dişlere
+                gelen yük dağılımı bozulabilir. Bu durumların varlığında porselen lamina uygulaması planlanmadan önce
+                yük dengesini bozan etken tedavi edilmelidir.</p>
+
+            <h3>Porselen Lamina Uygulamalarından Sonra Protezin Bakımı Nasıl Sağlanır?</h3>
+            <p>Porselen laminaların uzun ömürlü kullanılabilmesi için rutin ağız bakımı için gerekli olan diş fırçalama
+                ve diş ipi kullanımına özen gösterilmesi önemlidir. Özellikle protezin diş ile bağlantı oluşturduğu
+                alanların ideal bir şekilde temizlenmesine dikkat edilmelidir. Orantısız yükler bu protezlerin ömrünü
+                tehlikeye atacağından kabuklu ve çok sert yiyeceklerin tüketiminden kaçınılması önerilir. Düzenli diş
+                hekimi kontrolleri planlanarak ağız içerisinin güncel sağlık durumu ve protezin diş ile uyumunun rutin
+                olarak değerlendirilmesi önemlidir. Rutin muayeneler dişlerin yük dağılımında meydana gelebilecek
+                değişimlerin ya da dişlerde enfeksiyon gelişimlerinin erken dönemde teşhis edilmesini sağlayarak tedavi
+                ömrünün uzamasında etkili olabilir.</p>
+        </div>
+    </div>
+
+    <!-- Modal 2 -->
+    <div id="modal2" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h3>Ofis Tipi Diş Beyazlatma Uygulaması Nasıl Yapılır?</h3>
+            <p>Ofis tipi beyazlatma uygulamaları diş hekimi tarafından klinik ortamda kısa süre içerisinde yapılan
+                tedavilerdir. Tedaviye dişi çevreleyen dokuların etkilenmesini önlemek amacıyla izolasyon uygulaması ile
+                başlanır. Çevre dokular izole edildikten sonra dişlerin üzerine beyazlatıcı jel uygulanır ve homojen
+                olacak şekilde dağıtılır. Bölgeye UV ışını ya da lazer uygulaması yapılmasıyla birlikte jel aktive
+                edilmiş olur. Bu durum ortalama 1 saat gibi kısa bir sürede dişlerin renk tonlarının gözle görülür bir
+                şekilde ağartılmasını sağlar. Yeterli uygulamanın yapılmasının ardından diş yüzeyinde bulunan jel
+                bölgeden uzaklaştırılır ve dişler temizlenir. Uygulanacak seans sayısı kişinin renk değişim beklentisi
+                ve dişlerin renk değiştirme potansiyellerine bağlı olarak belirlenir.</p>
+
+            <h3>Ev Tipi Diş Beyazlatma Uygulaması Nasıl Yapılır?</h3>
+            <p>Ev tipi beyazlatma uygulamaları, diş hekiminin planlaması ve kontrolleriyle birlikte kişinin ev ortamında
+                yapacağı işlemlerle dişin ağartılmasını sağlayan tedavilerdir. Kişinin diş beyazlatma uygulamasını
+                yapabilmesi için öncelikle diş dizilimine özgü bir plak hazırlanması gerekir.
+
+                Bu plaklar diş hekiminin alacağı ölçüler üzerinden laboratuar ortamında hazırlanır ve hastaya teslim
+                edilir. Tedavi kişinin plaklara hekimin önerdiği dozda jeli yerleştirmesinin ardından plağı belirli bir
+                süre kullanmasıyla sağlanır. Bu uygulama diş hekimi tarafından hastaya uygun olarak planlanabilse de
+                genellikle 10 ila 15 gün yapılır. Etkili bir tedavi için plağın günlük ortalama 4 ila 6 saat ağız
+                içerisinde tutulması önerilir.</p>
+
+            <h3>Diş Beyazlatma Tedavilerinden Sonra Nelere Dikkat Edilmelidir?</h3>
+            <p>Diş beyazlatma tedavilerini takip eden ilk günlerde bir miktar hassasiyet gelişmesi normaldir. Minimal
+                düzeyde olan bu durum, ortalama 2 gün içerisinde ortadan kalkar. Uygulama sonucunda sağlanan beyazlık
+                etkisi ise renklendirici özelliğe sahip ürünlerin tüketilmesiyle zaman içerisinde azalabilir. Özellikle
+                tedaviyi takip eden ilk iki hafta, bu ürünlerin renk pigmentlerinin dişlere tutunmasının daha kolay
+                olduğu bir dönemdir. Uzun ömürlü bir tedavinin sağlanabilmesi için tedaviyi takip eden bu süreçte salça,
+                sigara, çay, kahve gibi yoğun renk pigmenti içeren ürünlerin tüketimine ara verilmesi önerilir.</p>
+
+
+
+
+
+
+        </div>
+    </div>
+
+    <!-- Modal 3 -->
+    <div id="modal3" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h3>Zirkon Kaplamaları Avantajları Nelerdir?</h3>
+            <p>Diş rengine uygun renk özelliklerine sahip olan en dayanıklı protez materyalidir. Bu sayede diş üzerine
+                gelen pek çok yükü sağlıklı bir şekilde karşılayabilir.
+
+                Beyaz renk tonuna sahip olduğu için alt yapı malzemesi olarak kullanıldığında metal alt yapılar ile
+                hazırlanan geleneksel protezlerden daha estetik bir sonuç verir. Cansız ya da mat görünümlere neden
+                olmaz, gri yansımalarla karşılaşılmaz.</p>
+
+            <h3>Zirkon Kaplamalar ile Uygulama Nasıl Yapılır?</h3>
+            <p>Gerekli muayenelerin yapılması ve tedavi planının temel hatlarıyla belirlenmesinin ardından restorasyonun
+                tasarımının yapılması ile tedavi sürecine başlanır. Fonksiyonların geri kazandırılması için ihtiyaç
+                duyulan tasarım; hastanın yüz profili, yaşı, karakteri ve estetik beklentileri gibi çeşitli parametreler
+                göz önünde bulundurularak detaylandırılır. Hazırlanan tasarım alternatifleri hastaya sunularak
+                düzenlenir ve nihai tasarıma karar verilir. Dişlerin çene arkı üzerinde diziliminin uygun olduğu
+                durumlarda hazırlanan tasarım ağız içerisinde tedaviye başlanmadan önce de prova edilebilir. Prova
+                seansında tasarım daha objektif bir şekilde değerlendirilebilir ve gerekli durumlarda tasarımda
+                düzenleme yapılabilir.
+                <br><br>
+                Tasarım aşaması için gerekli uygulamaların tamamlanmasının ardından dişlerin düzenlenmesi aşamasına
+                geçilir. Birincil olarak ilgili bölgeye lokal anestezi uygulanır ve bu sayede tedavinin konforlu bir
+                şekilde sürdürülmesi tamamlanır. Bölgedeki dokular uyuştuktan sonra varsa çürük dokular ve desteksiz
+                alanlar kaldırılır. Ardından zirkon kaplamalara yer hazırlamak amacıyla diş dokularında bir miktar
+                aşındırma yapılır. Aşındırmalar tamamlandığında dişlerin yeni formunun protezin tasarımına adapte
+                edilmesi amacıyla ağız içerisinden ölçü alınır ve laboratuvara gönderilir. Estetik kayıp yaşanmaması ve
+                işlem yapılan dişlerin korunması amacıyla ilgili dişlere geçici protezler uygulanır. Daimi protezler
+                laboratuvarda hazırlandıktan sonra klinikte dişler üzerinde prova edilir. Diş ile zirkon kaplamalar
+                ideal bir uyum içerisinde olduklarında protezler ilgili dişlere daimi yapıştırıcılar yardımıyla
+                sabitlendiğinde tedavi tamamlanır.
+
+            </p>
+        </div>
+    </div>
+
+    <!-- Modal 4 -->
+    <div id="modal4" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h3>Diş Taşı Temizliği Nasıl Yapılır?</h3>
+            <p>Diş taşları, dişlere, diş etlerine ve dokulara zarar veren bir şeydir. Ağız ve diş sağlığınızdan
+                uzaklaştırmadığınız taktirde ciddi diş problemlerine yol açabilir ve hatta diş kaybına da yol açabilir.
+                Bu sebeple düzenli olarak diş taşı temizliği yaptırarak diş taşı oluşumunu en aza indirirsiniz. Diş taşı
+                temizliği mutlaka yaptırmanız gereken acısız bir işlemdir. Diş taşı temizliğini uzman periodontoloji
+                hekimleri yapmalıdır.
+
+                Yarım saatlik kısa bir seans ile diş taşlarınızdan siz de kurtulabilirsiniz.</p>
+
+            <h3>Diş Taşı Temizliği Ne Sıklıkla Yapılmalıdır?</h3>
+            <p>Diş hekimi ziyaretlerinin sıklığı , kişinin ağız ve diş sağlığına bağlı olarak belirlenir. Hastanın
+                diş eti hastalığı veya diş eti hastalığı riski varsa (örneğin, sigara kullanımı veya şeker hastalığı
+                mevcutsa) altı ayda bir diş taşı temizliği yaptırılması önerilir. Öte yandan, plak (ve dolayısıyla diş
+                taşı) oluşumuna yatkın olan kişiler diş temizliğine daha sık ihtiyaç duyabilir. .</p>
+
+
+
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+    <!-- SAĞ: Yazı Alanı -->
+    <div class="endodonti-text2">
+        <h5>Diş Estetiği</h5>
+        <h2>Hasta Memnuniyeti</h2>
+        <p>
+            Diş hekimliğinde hasta memnuniyeti, yalnızca yapılan tedavinin başarısı ile değil; hastanın tedavi süreci
+            boyunca yaşadığı deneyimin bütünsel kalitesi ile de doğrudan ilişkilidir. Endodonti, estetik diş hekimliği
+            veya cerrahi fark etmeksizin; hastanın beklentilerinin doğru analiz edilmesi, tedavi planının açık biçimde
+            paylaşılması ve sürecin şeffaf bir iletişim çerçevesinde yürütülmesi memnuniyetin temel belirleyicileridir.
+        </p>
+
+        <p>
+            Klinik ortamında fiziksel konfor, hijyen standartları, teknolojik donanım, ve hekim-hasta ilişkisi gibi
+            faktörler, hastanın algıladığı hizmet kalitesini önemli ölçüde etkiler. Bunun yanında, hekim ve ekip
+            üyelerinin empatik yaklaşımı, hastanın kaygı düzeyini azaltarak tedaviye olan güveni pekiştirir.
+        </p>
+
+    </div>
+
+    <div style="height: 100px;"></div>
+
+    <div class="video-area2">
+        <video autoplay muted loop playsinline>
+            <source src="../public/img/estetik.mov" type="video/mp4">
+            Tarayıcınız video etiketini desteklemiyor.
+        </video>
+    </div>
+
+
+
+    <div style="height: 100px;"></div>
+
+
+
+
+
+
+
+
+    <div style="text-align: center; font-size: 39px; color: #346290; font-weight: bold;">
+        Diş Estetiği Sık Sorulan Sorular
+    </div>
+
+    <br>
+    <br>
+    <br>
+
+    <div class="content">
+
+        <div class="faq-item">
+            <input type="checkbox" id="question1" class="questions">
+            <label for="question1" class="question">
+                <span class="plus">+</span>
+                Dişlerimi beyazlatmak istiyorum ama zarar verir mi? Sonra hassasiyet olur mu?
+            </label>
+            <div class="answers">
+                Birçok kişi beyazlatma sonrası kısa süreli hassasiyet yaşayabilir ama kalıcı bir zarar oluşmaz. Doğru
+                ürün ve profesyonel uygulama ile güvenlidir. </div>
+        </div>
+
+        <div class="faq-item">
+            <input type="checkbox" id="question2" class="questions">
+            <label for="question2" class="question">
+                <span class="plus">+</span>
+                Benim dişlerim yamuk ama tel takmak istemiyorum, başka çözüm var mı?
+            </label>
+            <div class="answers">
+                Evet. Dişlerin durumuna göre şeffaf plak (Invisalign) veya lamine porselen gibi alternatiflerle diş teli
+                olmadan estetik düzelme sağlanabilir.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <input type="checkbox" id="question3" class="questions">
+            <label for="question3" class="question">
+                <span class="plus">+</span>
+                Porselen lamina ile zirkonyum kaplama arasında ne fark var, hangisi daha estetik durur?
+            </label>
+            <div class="answers">
+                Lamina (yaprak porselen) daha ince ve doğal ışık geçirgenliğine sahiptir; genellikle ön dişlerde estetik
+                amaçla tercih edilir.
+                Zirkonyum ise daha dayanıklıdır ve arka dişlerde ya da geniş restorasyonlarda kullanılır.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <input type="checkbox" id="question4" class="questions">
+            <label for="question4" class="question">
+                <span class="plus">+</span>
+                Gülüş estetiği yaptırırsam dişlerim çok yapay durur mu?
+            </label>
+            <div class="answers">
+                Hayır, doğru planlama yapılırsa dişlerin şekli, rengi ve yüz hatlarınla uyumlu olacak şekilde
+                tasarlanır. Hedef, doğal bir gülüş elde etmektir, “yapay” değil.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <input type="checkbox" id="question5" class="questions">
+            <label for="question5" class="question">
+                <span class="plus">+</span>
+                Diş estetiği ne kadar sürer? Kaç seansta tamamlanır?
+            </label>
+            <div class="answers">
+                İşleme göre değişir:
+                <br>
+                Beyazlatma: 1–2 seans
+                <br>
+                Lamina/zirkonyum: genellikle 5–7 gün
+                <br>
+                Gülüş tasarımı: kişiye özel planlandığı için ortalama 1–2 hafta içinde tamamlanır.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <input type="checkbox" id="question6" class="questions">
+            <label for="question6" class="question">
+                <span class="plus">+</span>
+                Diş estetiği yaptırmak pahalı mı? Herkese uygun seçenek var mı?
+            </label>
+            <div class="answers">
+                Kullanılan materyal, işlem sayısı ve teknolojilere göre fiyat değişir. Ancak diş estetiği artık sadece
+                lüks değil; kademeli ve uygun fiyatlı seçeneklerle herkes için ulaşılabilir hale geldi. </div>
+        </div>
+
+    </div>
+
+
+    <div style="height: 200px;"></div>
+
+
+
+
+    <div class="pg-footer">
+        <footer class="footer">
+            <svg class="footer-wave-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 100"
+                preserveAspectRatio="none">
+                <path class="footer-wave-path"
+                    d="M851.8,100c125,0,288.3-45,348.2-64V0H0v44c3.7-1,7.3-1.9,11-2.9C80.7,22,151.7,10.8,223.5,6.3C276.7,2.9,330,4,383,9.8 c52.2,5.7,103.3,16.2,153.4,32.8C623.9,71.3,726.8,100,851.8,100z">
+                </path>
+            </svg>
+
+            <div class="footer-content">
+
+                <div class="footer-content-column">
+                    <div class="footer-logo">
+                        <a class="footer-logo-link" href="#">
+                            <img src="../public/img/logo.png" alt="Logo" class="footer-logo-img">
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-content-column">
+                    <div class="footer-menu">
+                        <h2 class="footer-menu-name">Kliniğimiz</h2>
+                        <ul class="footer-menu-list">
+                            <li><a href="#">Diş Bülteni</a></li>
+                            <li><a href="#">Kadro</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-menu">
+                        <h2 class="footer-menu-name">Legal</h2>
+                        <ul class="footer-menu-list">
+                            <li><a href="#">Gizlilik Hakkı</a></li>
+                            <li><a href="#">Kullanım Hakkı</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="footer-content-column">
+                    <div class="footer-call-to-action">
+                        <h2 class="footer-call-to-action-title">İletişime Geçin</h2>
+                        <a class="footer-call-to-action-button" href="#">Randevu Alın</a>
+                    </div>
+                    <div class="footer-call-to-action">
+                        <h2 class="footer-call-to-action-title">Bizi Arayın</h2>
+                        <p><a class="footer-call-to-action-link" href="tel:02164553922">0216 455 39 22</a></p>
+                    </div>
+                </div>
+
+                <div class="footer-content-column">
+                    <div class="footer-social-links">
+                        <a class="footer-social-link" href="https://instagram.com/" target="_blank">Instagram</a>
+                        <a class="footer-social-link" href="#">Twitter</a>
+                        <a class="footer-social-link" href="#">Youtube</a>
+                        <a class="footer-social-link" href="#">WhatsApp</a>
+                    </div>
+                </div>
+
+            </div>
+
+
+
+
+
+            <div class="footer-copyright">
+                <p>©2025 | Designed By: Beyza Koç | All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+
+
+
+
+    <!-- Lenis JS -->
+    <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.23/bundled/lenis.min.js"></script>
+    <!-- Three.js r146 + GLTFLoader -->
+    <script src="https://cdn.jsdelivr.net/npm/three@0.146.0/build/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.146.0/examples/js/loaders/GLTFLoader.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/examples/js/controls/OrbitControls.js"></script>
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <!-- Site JS -->
+    <script src="../public/js/topbar.js"></script>
+    <script src="../public/js/enter.js"></script>
+    <script src="../public/js/teeth3d.js"></script>
+    <script src="../public/js/sayac.js"></script>
+    <script src="../public/js/typing.js"></script>
+    <script src="../public/js/hizmetler.js"></script>
+    <script src="../public/js/beforeafter.js"></script>
+
+    <script src="../public/js/estetikgiris.js"></script>
+
+    <script src="../public/js/detay.js"></script>
+</body>
+
+</html>

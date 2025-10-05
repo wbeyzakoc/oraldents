@@ -1,0 +1,210 @@
+ .wrappero {
+     margin: 0 auto;
+     position: relative;
+     top: -10em;
+     width: 960px;
+     padding: 0.5em 0.3em;
+     border: 1px solid #ffffff;
+     border-radius: 5px;
+     box-shadow: inset 0 0 20px -3px rgb(196, 237, 255), 0 0 2px rgb(108, 213, 255);
+     left: 0;
+ }
+
+ .chompers {
+     width: 396px;
+     width: auto;
+     position: relative;
+     margin: 0 auto;
+
+ }
+
+ .chompers img {
+     display: block;
+     width: 45%;
+     /* inline img’lerin sol hizalanması için */
+     margin: 0;
+     /* varsayılan margin varsa sıfırla */
+     position: relative;
+     /* gerekirse pozisyon ayarla */
+     left: 280px;
+     /* sola hizala */
+ }
+
+
+ .teeth2,
+ .overlay {
+     position: absolute;
+     z-index: -1;
+     top: 0;
+     float: left;
+     left: 90px;
+     width: 396px;
+     height: 191px;
+ }
+
+ .topTeeth,
+ .bottomTeeth {
+     position: absolute;
+     top: 20px;
+ }
+
+ .topTeeth {
+
+
+     z-index: 1;
+     left: 90%;
+     height: 90%;
+     width: 103%;
+
+     overflow: hidden;
+ }
+
+ .bottomTeeth {
+     z-index: 0;
+     bottom: 0;
+     width: 90%;
+     height: 51%;
+     left: 90%;
+     top: 45%;
+     margin: 0 auto;
+     overflow: hidden;
+ }
+
+ .topTeeth span,
+ .bottomTeeth span {
+     display: block;
+     position: relative;
+     top: -10%;
+     left: 0;
+     float: left;
+     width: 10%;
+     height: 200%;
+ }
+
+ .bottomTeeth span {
+     top: 13%;
+     height: 100%;
+ }
+
+ /* Teeth are funky sizes... */
+ .topTeeth .x-small,
+ .bottomTeeth .x-small {
+     width: 2.5%;
+ }
+
+ .topTeeth .special-small,
+ .bottomTeeth .special-small {
+     width: 3.5%;
+ }
+
+ .topTeeth .small,
+ .bottomTeeth .small {
+     width: 5%;
+ }
+
+ .topTeeth .semi-small,
+ .bottomTeeth .semi-small {
+     width: 6.5%;
+ }
+
+ .topTeeth .semi-large,
+ .bottomTeeth .semi-large {
+     width: 7.5%;
+ }
+
+ .topTeeth .special-large,
+ .bottomTeeth .special-large {
+     width: 13%;
+ }
+
+ .topTeeth .large,
+ .bottomTeeth .large {
+     width: 15%;
+ }
+
+ .topTeeth .x-large,
+ .bottomTeeth .x-large {
+     width: 17.5%;
+ }
+
+ .topTeeth .xx-large,
+ .bottomTeeth .xx-large {
+     width: 20%;
+ }
+
+ .highlight {
+     background: rgba(255, 255, 255, 0.944) !important;
+ }
+
+ /* Link Overlay (z-index fix) */
+
+ .overlay {
+     z-index: 9999;
+     position: relative;
+ }
+
+ .overlay span {
+     cursor: pointer;
+
+ }
+
+ /* Control Styles */
+
+ #currentColor {
+     display: inline-block;
+     border: 1px solid #444;
+     width: 20px;
+     height: 15px;
+     cursor: pointer;
+ }
+
+
+ /* Color Button Styles */
+
+ .controls,
+ .colors {
+     float: none;
+     /* float kaldır */
+     width: 100%;
+     /* kapsayıcı genişliği */
+     text-align: left;
+     /* soldan başla */
+     margin: 0.5em 0;
+     /* üstten ve alttan boşluk */
+     text-align: center;
+ }
+
+ .controls label {
+     margin: 0 0 0 0.5em;
+ }
+
+
+
+ .color-preview {
+     width: 15px;
+     display: inline-block;
+     height: 15px;
+     border: 1px solid #888;
+     vertical-align: middle;
+     margin: 0 5px 0 0;
+ }
+
+ .color {
+     text-transform: capitalize;
+     cursor: pointer;
+     border: 1px solid #1887c3;
+     border-radius: 3px;
+     font-size: 0.5em;
+     box-shadow: 0 0 1px rgba(255, 255, 255, 0.7);
+     margin: 0.2em;
+     padding: 0.2em 0.3em;
+     background: #f3f3f3;
+     background: url(data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiA/Pgo8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgdmlld0JveD0iMCAwIDEgMSIgcHJlc2VydmVBc3BlY3RSYXRpbz0ibm9uZSI+CiAgPGxpbmVhckdyYWRpZW50IGlkPSJncmFkLXVjZ2ctZ2VuZXJhdGVkIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgeDE9IjAlIiB5MT0iMCUiIHgyPSIwJSIgeTI9IjEwMCUiPgogICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI2YzZjNmMyIgc3RvcC1vcGFjaXR5PSIxIi8+CiAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiNkYmRiZGIiIHN0b3Atb3BhY2l0eT0iMSIvPgogIDwvbGluZWFyR3JhZGllbnQ+CiAgPHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9IjEiIGhlaWdodD0iMSIgZmlsbD0idXJsKCNncmFkLXVjZ2ctZ2VuZXJhdGVkKSIgLz4KPC9zdmc+);
+     background: -moz-linear-gradient(top, #ffffff 0%, #dbdbdb 100%);
+     background: -webkit-gradient(linear, left top, left bottom, color-stop(0%, #f3f3f3), color-stop(100%, #dbdbdb));
+     background: -webkit-linear-gradient(top, #ffffff 0%, #dbdbdb 100%);
+     background: -o-linear-gradient(top, #ffffff 0%, #ffffff 100%);
+     background: -ms-linear-gradient(top, #ffffff 0%, #ffffff 100%);
+     background: linear-gradient(to bottom, #aed6eb 0%, #ffffff 100%);
+     filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#f3f3f3', endColorstr='#dbdbdb', GradientType=0);
+ }

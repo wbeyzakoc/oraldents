@@ -1,0 +1,154 @@
+.layout {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    max-width: 1200px;
+    margin: 20px auto;
+    gap: 40px;
+}
+
+.left-side {
+    flex: 3;
+}
+
+.right-side {
+    flex: 2;
+    /* daha geniş alan, satırlar uzun */
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #333;
+}
+
+.left-side h2 {
+    margin-bottom: 20px;
+    font-size: 2rem;
+    color: #354d6d;
+    text-align: left;
+}
+
+.right-side h3 {
+    margin-bottom: 20px;
+    font-size: 2rem;
+    color: #354d6d;
+    text-align: left;
+}
+
+.right-side p {
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+    color: #000;
+    text-align: left;
+    line-height: 1.6;
+    /* max-width kaldırıldı, kapsayıcıya göre satır uzunluğu ayarlanır */
+}
+
+.viewport {
+    display: grid;
+    grid-template-columns: repeat(3, 200px);
+    gap: 8px 15px;
+    justify-content: start;
+    font-size: 94px;
+    /* sola yasla */
+}
+
+.flip-card {
+    width: 200px;
+    height: 200px;
+    perspective: 1000px;
+    position: relative;
+}
+
+.flip-card .card-front,
+.flip-card .card-back {
+    backface-visibility: hidden;
+    transition: transform 0.6s;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+}
+
+.flip-card .card-front {
+    transform: rotateY(0deg);
+    background-size: cover;
+    background-position: center;
+}
+
+.flip-card .card-back {
+    transform: rotateY(-180deg);
+    background: #abcbe0;
+    color: rgb(0, 0, 0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+    padding: 10px;
+    text-align: center;
+}
+
+.flip-card:hover .card-front {
+    transform: rotateY(180deg);
+}
+
+.flip-card:hover .card-back {
+    transform: rotateY(0deg);
+}
+
+
+
+
+.implant-detail {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    /* üstten hizala */
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+    font-size: 1.1rem;
+}
+
+.implant-detail .text {
+    flex: 2;
+    /* yazı kısmı daha geniş */
+}
+
+.implant-detail .images {
+    flex: 1;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: flex-start;
+    align-items: flex-start;
+    position: relative;
+    /* ekledik */
+    left: -1100px;
+    /* artık çalışır */
+}
+
+
+.implant-detail img {
+    width: 100%;
+    max-width: 600px;
+    border-radius: 12px;
+    display: block;
+
+}
+
+.implant-detail .images img {
+    width: 100%;
+    max-width: 300px;
+    border-radius: 12px;
+    display: block;
+    transition: transform 0.3s ease;
+    /* geçiş efekti */
+}
+
+.implant-detail .images img:hover {
+    transform: scale(1.1);
+    /* %10 büyüme */
+    cursor: pointer;
+    /* imleci değiştir */
+}

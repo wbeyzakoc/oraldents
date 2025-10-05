@@ -1,0 +1,111 @@
+ .main3 {
+     height: 100vh;
+     color: white;
+     padding: 10px;
+     text-align: center;
+     background-image: url('../img/pedogecis.jpg');
+     /*	background-image: url(../images/11.jpg);  */
+     background-repeat: no-repeat;
+     background-size: cover;
+     /*	background-position: top right;  */
+     background-position: center center;
+     background-attachment: fixed;
+
+ }
+
+ .endodontim-text2 h3 {
+     font-family: "Gloria Hallelujah", cursive;
+     color: #407499;
+     font-size: 24px;
+     margin-bottom: 15px;
+     margin-bottom: 12px;
+     font-weight: 600;
+ }
+
+ .endodontim-text2 h2 {
+     font-family: "Gloria Hallelujah", cursive;
+     color: #407499;
+     font-size: 24px;
+     margin-bottom: 12px;
+     font-weight: 600;
+     margin-bottom: 15px;
+
+ }
+
+ .endodontim-text2 {
+     position: relative;
+     flex: 1;
+     /* kalan alanı kaplar */
+     max-width: 1000px;
+     font-size: 18px;
+     /* paragraf yazı boyutu */
+     line-height: 1.6;
+     /* satır aralığı */
+     left: 150px;
+ }
+
+ .endodontim-text2 p {
+     font-family: "Pangolin", cursive;
+     margin-bottom: 15px;
+
+
+ }
+
+
+ /* Video alanı */
+ .video-aream {
+     flex: 0 0 500px;
+     /* sabit genişlik */
+     margin-top: 80px;
+ }
+
+ .video-aream video {
+     width: 100%;
+     height: auto;
+     display: block;
+     border-radius: 8px;
+     /* isteğe bağlı görsel güzellik */
+ }
+
+
+
+ .img-right {
+     float: right;
+     position: relative;
+     right: -130px;
+     /* Sağ tarafa yasla */
+     width: 400px;
+     /* Genişlik: ihtiyaca göre ayarla */
+     height: auto;
+     /* Oranı koru */
+     margin-left: 40px;
+     /* Metinle arası boşluk artırıldı */
+
+     /* Sağ boşluk eklendi */
+     margin-top: 40px;
+     /* Üstten boşluk eklendi */
+     margin-bottom: 50px;
+     /* Alt boşluk artırıldı */
+     border-radius: 20px;
+     /* Köşeleri yuvarla */
+     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+     /* Hafif gölge */
+     /* Sürekli yukarı-aşağı hareket için animasyon */
+     animation: floatUpDown 3s ease-in-out infinite;
+ }
+
+ @keyframes floatUpDown {
+     0% {
+         transform: translateY(0);
+     }
+
+     50% {
+         transform: translateY(-20px);
+         /* 20px yukarı çıkıyor */
+     }
+
+     100% {
+         transform: translateY(0);
+         /* tekrar başlangıç konumuna dönüyor */
+     }
+ }

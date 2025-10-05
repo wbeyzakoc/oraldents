@@ -1,0 +1,107 @@
+.second {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: #fafefe;
+    text-align: center;
+    padding: 40px 20px;
+    position: relative;
+}
+
+/* Sayaçlar */
+.counters {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 40px;
+    z-index: 2;
+    position: absolute;
+    top: 90px;
+}
+
+.counter-box {
+    background: white;
+    border-radius: 12px;
+    padding: 30px 40px;
+    min-width: 160px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.counter-box:hover {
+    transform: translateY(-8px);
+}
+
+.counter-box span {
+    display: block;
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #5e82a2;
+}
+
+.counter-box p {
+    margin-top: 10px;
+    font-size: 1.1rem;
+    color: #555;
+}
+
+/* 3D model ve kutu yan yana */
+
+
+#canvas3d {
+    position: absolute;
+    top: 170px;
+    left: 20%;
+    transform: translateX(-50%);
+}
+
+.model-container {
+    display: flex;
+    gap: 30px;
+    position: absolute;
+    top: 400px;
+    /* dikeyde aşağıya */
+    left: 60%;
+    /* yatayda sağa kaydır */
+    align-items: flex-start;
+    /* kutu üstten hizalı */
+}
+
+.info-box {
+    background: white;
+    padding: 20px 30px;
+
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(144, 169, 181, 0.641);
+    width: 550px;
+
+    height: auto;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    margin-top: 30px;
+    align-items: flex-start;
+    position: relative;
+    /* absolute yerine relative */
+    top: 100px;
+    left: 12%;
+}
+
+.info-box h3 {
+    margin-top: 0;
+    font-size: 1.9rem;
+    color: #5e82a2;
+    margin-bottom: 12px;
+}
+
+.info-box p {
+    font-size: 1.25rem;
+    color: #555;
+    line-height: 1.6;
+    text-align: left;
+}

@@ -1,0 +1,189 @@
+ .yirmilik-section {
+     padding: 0;
+     /* Üst boşluk kalksın */
+     background: #fff;
+ }
+
+ .yirmilik-container {
+     max-width: var(--container-max-width);
+     margin: 0 auto;
+     display: flex;
+     align-items: stretch;
+     /* Görsel ve yazı hizalansın */
+     gap: var(--gap);
+     overflow: visible;
+     min-height: 100vh;
+     /* (İstersen tam ekran görünüm için) */
+ }
+
+ /* SOL: Resim */
+ .yirmilik-container img {
+     width: 50%;
+     max-width: 600px;
+     height: auto;
+     border-radius: 0 0 12px 0;
+     /* sadece sağ alt köşeyi yumuşat */
+
+     object-fit: cover;
+     display: block;
+     align-self: flex-start;
+     /* üstten hizala */
+
+     /* Daha yavaş ve akıcı giriş */
+     transform: translateX(-120px);
+     opacity: 0;
+     transition: transform 1.6s cubic-bezier(.25, .9, .25, 1), opacity 1.6s ease;
+     will-change: transform, opacity;
+ }
+
+ /* SAĞ: Yazı alanı */
+ .yirmilik {
+     width: 50%;
+     padding: 60px 30px;
+     /* görselle hizalı ve şık */
+     color: var(--text-color);
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+ }
+
+ .yirmilik h5 {
+     margin: 0 0 10px;
+     font-size: 14px;
+     letter-spacing: .6px;
+     text-transform: uppercase;
+     color: #3780ae;
+
+ }
+
+ .yirmilik h2 {
+     margin: 0 0 18px;
+     font-size: 28px;
+     line-height: 1.15;
+     color: #285a79;
+
+ }
+
+ .yirmilik p {
+     margin: 0 0 14px;
+     font-size: 16px;
+     line-height: 1.6;
+     color: #444;
+ }
+
+ /* Fotoğraf görünür olduğunda animasyon başlasın */
+ .yirmilik-container img.slide-in {
+     transform: translateX(0);
+     opacity: 1;
+ }
+
+ /* Mobil görünüm */
+ @media (max-width: 900px) {
+     .yirmilik-container {
+         flex-direction: column;
+         gap: 0;
+     }
+
+     .yirmilik-container img,
+     .yirmilik {
+         width: 100%;
+     }
+
+     .yirmilik {
+         padding: 40px 20px;
+     }
+
+     .yirmilik h2 {
+         font-size: 22px;
+     }
+ }
+
+
+
+
+
+
+ .cekim-container {
+     max-width: var(--container-max-width);
+     margin: 0 auto;
+     display: flex;
+     align-items: stretch;
+     /* Görsel ve yazı hizalansın */
+     gap: var(--gap);
+     overflow: visible;
+
+     min-height: 100vh;
+
+ }
+
+
+ .cekim-container img {
+     width: 100%;
+     max-width: 600px;
+     height: 600px;
+
+
+
+ }
+
+ .cekim {
+     width: 50%;
+     padding: 60px 30px;
+     /* görselle hizalı ve şık */
+     color: var(--text-color);
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+ }
+
+ .cekim h5 {
+     margin: 0 0 10px;
+     font-size: 14px;
+     letter-spacing: .6px;
+     text-transform: uppercase;
+
+     color: #3780ae;
+ }
+
+ .cekim h2 {
+     margin: 0 0 18px;
+     font-size: 28px;
+     line-height: 1.15;
+
+     color: #285a79;
+
+ }
+
+ .cekim p {
+     margin: 0 0 14px;
+     font-size: 16px;
+     line-height: 1.6;
+     color: #444;
+ }
+
+ /* Fotoğraf görünür olduğunda animasyon başlasın */
+ .cekim-container img.slide-in {
+     transform: translateX(0);
+     opacity: 1;
+ }
+
+ /* Mobil görünüm */
+ @media (max-width: 900px) {
+     .cekim-container {
+         flex-direction: column;
+         gap: 0;
+     }
+
+     .cekim-container img,
+     .cekim {
+         width: 100%;
+     }
+
+     .cekim {
+         padding: 40px 20px;
+     }
+
+     .cekim h2 {
+         font-size: 22px;
+     }
+ }

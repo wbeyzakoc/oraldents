@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../public/css/index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <title>OralDentist</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <style>
+        body,
+        html {
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+        }
+
+        section {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+
+        #canvas3d {
+            width: 100%;
+            height: 500px;
+            display: block;
+        }
+
+        .section-heading {
+            font-size: 2.5rem;
+            margin-top: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Topbar -->
+    <div class="topbar" id="topbar">
+        <div class="wrapper">
+            <div class="left">
+                <a href="../index.html">ANA SAYFA</a>
+
+                <!-- Hizmetler Dropdown -->
+                <div class="dropdown">
+                    <a href="#services" class="dropbtn">HİZMETLER</a>
+                    <div class="dropdown-content">
+                        <a href="pedodonti.html">Pedodonti</a>
+
+                        <a href="implant.html">İmplant</a>
+                        <a href="ortodonti.html">Ortodonti</a>
+                        <a href="endodonti.html">Endodonti</a>
+                        <a href="estetik.html">Diş Estetiği</a>
+                        <a href="periodonti.html">Periodonti</a>
+                        <a href="cene.html">Çene Cerrahisi</a>
+                    </div>
+                </div>
+            </div>
+            <div class="center">
+                <img src="../public/img/logo.png" alt="logo">
+            </div>
+            <div class="right">
+                <a href="../index.html#team">KADRO</a>
+                <a href="contact.html">İLETİŞİM</a>
+            </div>
+        </div>
+    </div>
+    <button class="menu-toggle" id="menuToggle">
+        <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <!-- Container -->
+    <div class="endodontivideo-container">
+        <!-- SOL: Video -->
+        <div class="video-area">
+            <video autoplay muted loop playsinline>
+                <source src="../public/img/endodonti.mov" type="video/mp4">
+                Tarayıcınız video etiketini desteklemiyor.
+            </video>
+        </div>
+
+        <!-- SAĞ: Yazı Alanı -->
+        <div class="endodonti-text">
+            <h5>Endodonti</h5>
+            <h2>Kanal Tedavisi</h2>
+            <p>
+                Dişlerde enfeksiyon gelişmesi pek çok dokunun hasar görmesine, fonksiyonları kısıtlayarak kişinin konfor
+                kayıpları yaşamasına neden olabilir. Dokuların sağlığının korunması amacıyla enfeksiyonun yayılım
+                gösterdiği bölgelere bağlı olarak çeşitli tedavi uygulamalarının yapılması planlanabilir. Kanal tedavisi
+                bu kapsamda sağlık durumunun oluşturması amacıyla uygulanan tedavi yöntemleri arasında yer alır.
+            </p>
+            <h3>Kanal Tedavisi Nedir?</h3>
+            <p>
+                Kanal tedavisi, dişin geri dönüşümsüz hasar gören damar sinir paketinin uzaklaştırılarak açılan boşluk
+                alanın kanal dolgusu ile doldurulmasını kapsayan tedavi işlemleridir. Bölgedeki enfeksiyon kaynağının
+                ortadan kaldırılarak doku kayıplarının ilerlemesini önlemek amacıyla uygulanır.
+            </p>
+        </div>
+    </div>
+
+
+    <div style="height: 130px;"></div>
+
+    <div class="mainn"></div>
+
+
+
+
+    <section class="endodontilaser-section">
+        <div class="endodontilaser-container">
+
+
+
+
+            <!-- SOL: Resim -->
+            <img src="../public/img/lazerkanal.png" alt="Lazer Destekli Kanal Tedavisi">
+
+            <!-- SAĞ: Yazı Alanı -->
+            <div class="endodonti-text2">
+                <h5>Endodonti</h5>
+                <h2>Lazer Destekli Kanal Tedavisi</h2>
+                <p>
+                    Çeşitli etkenlerin ağız sağlığında neden olduğu bozulmalar dişin damar ve sinir paketini
+                    etkileyebilir.
+                    Damar ve sinir paketinde gelişen enfeksiyonlar bölgeyi bakterilerin çoğalması için uygun bir hale
+                    getirerek damar ve sinir paketinin geri dönüşümsüz olarak hasar görmesine neden olabilir. Bölgedeki
+                    enfeksiyonun sağlıklı dokulara yayılmasını önlemek için hasarın geri dönüşümsüz olduğu durumlarda
+                    kanal
+                    tedavilerine ihtiyaç duyulur.
+                </p>
+
+                <p>
+                    Bu tedavilerin başarı oranı pek çok parametreye göre değişkenlik gösterebilir. Günümüzde rutin
+                    işlemlere
+                    dahil edilen birtakım güncel uygulamalarla yapılan tedaviler ise işlemlerin başarı şansını artırıcı
+                    etki
+                    gösterebilir. Lazer destekli kanal tedavisi bu kapsamda sıklıkla uygulanan yöntemler arasında yer
+                    alır.
+                </p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- SAĞ: Yazı Alanı -->
+    <div class="endodonti-text2">
+        <h5>Endodonti</h5>
+        <h2>Mta Destekli Rejeneratif Kanal Tedavisi</h2>
+        <p>
+            Dental tedaviler planlanırken dokuların doğal yapılarını maksimum oranda korumak hedeflenmelidir.
+            Günümüzde gelişen teknolojilerle birlikte rutin uygulamalara giren pek çok tedavi, doğal yapılardaki
+            bozulmaların dokuların ilk gelişim mekanizmasına uygun olarak geri döndürülmesini mümkün kılmıştır.
+        </p>
+
+        <p>
+            Rejeneratif tedaviler olarak bilinen bu uygulamalar, gün geçtikçe farklı dokular üzerinde
+            uygulanabilir hale gelmiş ve geri dönüşümsüz kabul edilen pek çok durumun tedavisinde umut verici
+            sonuçlar sağlanmıştır. Diş hekimliğinde MTA destekli rejeneratif kanal tedavisi bu kapsamda
+            uygulanabilen tedavi yöntemleri arasında yer alır.
+        </p>
+    </div>
+
+
+
+
+
+
+    <section class="endodontilast-section">
+        <div class="endodontilast-container">
+
+
+
+
+            <!-- SOL: Resim -->
+            <img src="../public/img/endodonti2.png" alt="Lazer Destekli Kanal Tedavisi">
+
+            <!-- SAĞ: Yazı Alanı -->
+            <div class="endodonti-text3">
+
+                <h2>MTA Destekli Rejeneratif Kanal Tedavisi Nedir?</h2>
+                <p>
+                    MTA destekli rejeneratif kanal tedavisi, dişin kök kanalı içerisinde belirli bir alanda dolaşım
+                    sisteminin yeniden sağlanması ve bölgenin MTA materyaliyle korunmasını kapsayan kanal tedavisi
+                    işlemleridir. Kök ucu kapanmamış gelişimi devam eden dişlerde diş kalınlığını artırarak dokunun
+                    ideal dayanıklılık özelliklerine ulaşabilmesi amacıyla planlanır.
+                </p>
+
+                <h2>MTA Destekli Rejeneratif Kanal Tedavisi Nasıl Uygulanır?</h2>
+                <p>
+                    Canlı hücrelerin bulunduğu bölgeleri irrite etmemek ve hücreleri maksimum oranda korumak amacıyla
+                    bölge özel bir solüsyonla dikkatli bir şekilde temizlenir. Ardından kanal içerisine antibiyotik patı
+                    uygulanarak dişe geçici dolgu uygulaması yapılır ve antibiyotiklerin etkinlik süresi beklenir.</p>
+
+
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div style="text-align: center; font-size: 39px; color: #346290; font-weight: bold;">
+        Endodonti Sık Sorulan Sorular
+    </div>
+
+    <br>
+    <br>
+    <br>
+
+    <div class="content">
+
+        <div class="faq-item">
+            <input type="checkbox" id="question1" class="questions">
+            <label for="question1" class="question">
+                <span class="plus">+</span>
+                Kanal tedavisi ne kadar sürer?
+            </label>
+            <div class="answers">
+                Tek köklü dişlerde genellikle 1 seans (30–60 dk), çok köklü dişlerde ise 2–3 seans sürebilir. </div>
+        </div>
+
+        <div class="faq-item">
+            <input type="checkbox" id="question2" class="questions">
+            <label for="question2" class="question">
+                <span class="plus">+</span>
+                Kanal tedavisi sonrası ağrı normal midir?
+            </label>
+            <div class="answers">
+                Evet, özellikle ilk 1–3 gün hafif ağrı, dişe basınca hassasiyet olabilir. Genellikle ağrı kesiciyle
+                kontrol altına alınabilir.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <input type="checkbox" id="question3" class="questions">
+            <label for="question3" class="question">
+                <span class="plus">+</span>
+                Kanal tedavisi yapılan diş tekrar ağrır mı?
+            </label>
+            <div class="answers">
+                Bazen enfeksiyon tekrarlayabilir. Bu durumda revizyon (yeniden kanal tedavisi) veya nadiren cerrahi
+                (apikal rezeksiyon) gerekebilir.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <input type="checkbox" id="question4" class="questions">
+            <label for="question4" class="question">
+                <span class="plus">+</span>
+                Kanal tedavisinin ömrü ne kadardır?
+            </label>
+            <div class="answers">
+                Doğru yapılmış ve iyi korunmuş kanal tedavileri 10 yıl ve daha uzun süre ağızda kalabilir.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <input type="checkbox" id="question5" class="questions">
+            <label for="question5" class="question">
+                <span class="plus">+</span>
+                Kanal tedavisinden sonra nelere dikkat etmeliyim?
+            </label>
+            <div class="answers">
+                İlk 24 saat sert gıdalardan kaçının.
+                <br>
+                Dişi zorlamayın, kaplama yapılana kadar dikkat edin.
+                <br>
+                Düzenli diş fırçalama ve diş ipi kullanın.
+                <br>
+                Kontrolleri aksatmayın.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <input type="checkbox" id="question6" class="questions">
+            <label for="question6" class="question">
+                <span class="plus">+</span>
+                Kanal tedavisi ücretine dolgu veya kaplama dahil mi?
+            </label>
+            <div class="answers">
+                Genellikle hayır.
+                Kanal tedavisi ücreti sadece kök içi işlemleri kapsar.
+                Daha sonra yapılacak dolgu, inley/onley veya porselen kaplama işlemleri ayrı ücretlendirilir. </div>
+        </div>
+
+    </div>
+
+
+    <div style="height: 200px;"></div>
+
+
+
+
+
+
+
+    <div class="pg-footer">
+        <footer class="footer">
+            <svg class="footer-wave-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 100"
+                preserveAspectRatio="none">
+                <path class="footer-wave-path"
+                    d="M851.8,100c125,0,288.3-45,348.2-64V0H0v44c3.7-1,7.3-1.9,11-2.9C80.7,22,151.7,10.8,223.5,6.3C276.7,2.9,330,4,383,9.8 c52.2,5.7,103.3,16.2,153.4,32.8C623.9,71.3,726.8,100,851.8,100z">
+                </path>
+            </svg>
+
+            <div class="footer-content">
+
+                <div class="footer-content-column">
+                    <div class="footer-logo">
+                        <a class="footer-logo-link" href="#">
+                            <img src="../public/img/logo.png" alt="Logo" class="footer-logo-img">
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-content-column">
+                    <div class="footer-menu">
+                        <h2 class="footer-menu-name">Kliniğimiz</h2>
+                        <ul class="footer-menu-list">
+                            <li><a href="#">Diş Bülteni</a></li>
+                            <li><a href="#">Kadro</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-menu">
+                        <h2 class="footer-menu-name">Legal</h2>
+                        <ul class="footer-menu-list">
+                            <li><a href="#">Gizlilik Hakkı</a></li>
+                            <li><a href="#">Kullanım Hakkı</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="footer-content-column">
+                    <div class="footer-call-to-action">
+                        <h2 class="footer-call-to-action-title">İletişime Geçin</h2>
+                        <a class="footer-call-to-action-button" href="#">Randevu Alın</a>
+                    </div>
+                    <div class="footer-call-to-action">
+                        <h2 class="footer-call-to-action-title">Bizi Arayın</h2>
+                        <p><a class="footer-call-to-action-link" href="tel:02164553922">0216 455 39 22</a></p>
+                    </div>
+                </div>
+
+                <div class="footer-content-column">
+                    <div class="footer-social-links">
+                        <a class="footer-social-link" href="https://instagram.com/" target="_blank">Instagram</a>
+                        <a class="footer-social-link" href="#">Twitter</a>
+                        <a class="footer-social-link" href="#">Youtube</a>
+                        <a class="footer-social-link" href="#">WhatsApp</a>
+                    </div>
+                </div>
+
+            </div>
+
+
+
+
+
+            <div class="footer-copyright">
+                <p>©2025 | Designed By: Beyza Koç | All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+
+
+    <!-- Lenis JS -->
+
+    <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.23/bundled/lenis.min.js"></script>
+    <!-- Three.js r146 + GLTFLoader -->
+    <script src="https://cdn.jsdelivr.net/npm/three@0.146.0/build/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.146.0/examples/js/loaders/GLTFLoader.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/examples/js/controls/OrbitControls.js"></script>
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <!-- Site JS -->
+    <script src="../public/js/topbar.js"></script>
+    <script src="../public/js/enter.js"></script>
+    <script src="../public/js/teeth3d.js"></script>
+    <script src="../public/js/sayac.js"></script>
+    <script src="../public/js/typing.js"></script>
+    <script src="../public/js/hizmetler.js"></script>
+
+
+    <script src="../public/js/beforeafter.js"></script>
+    <script src="../public/js/slider.js"></script>
+    <script src="../public/js/slider.js"></script>
+    <script src="../public/js/pedohizmet.js"></script>
+    <script src="../public/js/parallax.js"></script>
+    <script src="../public/js/implantdetay.js"></script>
+
+    <script src="../public/js/ortotur.js"></script>
+    <script src="../public/js/ortotel.js"></script>
+
+    <script src="../public/js/endodonticard.js"></script>
+
+    <script src="../public/js/deneme.js"></script>
+
+</body>
+
+</html>

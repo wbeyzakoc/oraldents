@@ -1,0 +1,74 @@
+.mainn {
+    height: 100vh;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    background-image: url('../img/endodontigecis2.png');
+    /*	background-image: url(../images/11.jpg);  */
+    background-repeat: no-repeat;
+    background-size: cover;
+    /*	background-position: top right;  */
+    background-position: center center;
+    background-attachment: fixed;
+
+}
+
+
+
+/* Yazı alanı */
+.endodonti-text2 {
+    position: relative;
+    flex: 1;
+    /* kalan alanı kaplar */
+    max-width: 1220px;
+    font-size: 18px;
+    /* paragraf yazı boyutu */
+    line-height: 1.6;
+    /* satır aralığı */
+    margin-top: 0px;
+    left: 80px;
+}
+
+/* Başlıklar */
+.endodonti-text2 h5 {
+    color: #6a90ab;
+    font-size: 22px;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.endodonti-text2 h2 {
+    color: #407499;
+    font-size: 28px;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.endodonti-text2 h3 {
+    color: #407499;
+    font-size: 24px;
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+
+
+.endodonti-text2 h5,
+.endodonti-text2 h2,
+.endodonti-text2 h3,
+.endodonti-text2 p {
+    margin-bottom: 15px;
+}
+
+/* Responsive: Mobil cihazlarda alt alta */
+@media (max-width: 900px) {
+    .endodontimta-container {
+        flex-direction: column;
+        padding-top: 20px;
+    }
+
+
+    .endodonti-text2 {
+        flex: 1 1 100%;
+        max-width: 100%;
+    }
+}

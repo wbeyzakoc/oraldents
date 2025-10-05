@@ -1,0 +1,87 @@
+#full-slider {
+    width: 100%;
+    height: 100vh;
+    /* section tam ekran yüksekliği */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+
+    top: 50%;
+}
+
+.slider-container {
+    width: 80%;
+    /* section içinde slider genişliği */
+    max-width: 1000px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.slider-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.slider-track {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}
+
+.slide {
+    flex: 0 0 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.slide img {
+    width: auto;
+    height: 70vh;
+    /* section yüksekliğine göre resim */
+    object-fit: contain;
+    display: block;
+}
+
+button.prev,
+button.next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+    background: rgba(255, 255, 255, 0.7);
+    border: none;
+    font-size: 2rem;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button.prev {
+    left: 0;
+}
+
+button.next {
+    right: 0;
+}
+
+#full-slider>p {
+    font-family: "Pangolin", cursive;
+    font-size: 1.3rem;
+    line-height: 1.2;
+    /* satır arası açıklık */
+    color: #35688f;
+    max-width: 1200px;
+    /* satır çok kısa olmasın */
+    margin: 30px auto;
+    /* ortala, üstten boşluk bırak */
+    padding: 0 20px;
+    /* kenarlardan nefes al */
+    text-align: justify;
+    /* iki yana yasla */
+}

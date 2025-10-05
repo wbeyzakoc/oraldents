@@ -1,0 +1,235 @@
+.giris {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    /* tüm ekran yüksekliği */
+    overflow: hidden;
+}
+
+.giris img {
+    width: auto;
+    position: relative;
+    top: 200px;
+    right: 300px;
+    /* genişlik otomatik */
+    height: auto;
+    /* yükseklik otomatik */
+    max-width: 100vw;
+    /* ekran genişliğini geçmesin */
+    max-height: 100vh;
+
+
+}
+
+.giris .overlay-text {
+    position: absolute;
+    top: 60%;
+    right: 5%;
+
+    transform: translateY(-50%);
+    text-align: right;
+    color: #01111d;
+}
+
+.giris .overlay-text h1.giris-title {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+    font-weight: bold;
+    color: #123456;
+    /* başlık için koyu renk */
+}
+
+.giris .overlay-text h2 {
+    font-size: 1.5rem;
+    line-height: 1.4;
+    background: rgba(255, 255, 255, 0.7);
+    /* okunabilirlik için */
+    padding: 10px 15px;
+    border-radius: 8px;
+    display: inline-block;
+}
+
+
+
+
+.main {
+    height: 100vh;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    background-image: url('../img/implant2.png');
+    /*	background-image: url(../images/11.jpg);  */
+    background-repeat: no-repeat;
+    background-size: cover;
+    /*	background-position: top right;  */
+    background-position: center center;
+    background-attachment: fixed;
+
+}
+
+.text-wrapper {
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: 0;
+    position: relative;
+    top: 20px;
+    /* yukarıdan boşluğu küçültür */
+    text-align: left;
+    /* içerik sola hizalı kalır */
+}
+
+
+.text-wrapper h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.text-wrapper p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+}
+
+
+
+.implant-text {
+    position: absolute;
+    top: 90px;
+    /* section üstünden boşluk */
+    right: 5px;
+    /* section sağından boşluk */
+    max-width: 450px;
+
+    padding: 20px;
+
+}
+
+.implant-text h5 {
+    font-size: 1rem;
+    color: #356b97;
+    margin-bottom: 0.5rem;
+}
+
+.implant-text h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: #023a69;
+}
+
+.implant-text p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+
+
+}
+
+.implant-section {
+    max-width: 65ch;
+    margin: 2rem auto;
+    padding: 1rem;
+    line-height: 1.8;
+
+    color: #333;
+}
+
+.implant-detail {
+    max-width: 75ch;
+
+    left: 10%;
+    padding: 1rem;
+    line-height: 1.8;
+
+    color: #333;
+}
+
+/* Başlangıç konumu */
+.animate-left,
+.animate-right {
+    opacity: 0;
+    transform: translateX(0);
+    transition: all 0.8s ease-out;
+}
+
+/* Soldan gelen */
+.animate-left {
+    transform: translateX(-50px);
+}
+
+/* Sağdan gelen */
+.animate-right {
+    transform: translateX(50px);
+}
+
+/* Ekrana gelince aktif */
+.animate-left.active,
+.animate-right.active {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* Başlık stili ve başına küçük ikon ekleme */
+.implant-section h2 {
+    font-size: 1.8rem;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    position: relative;
+    padding-left: 2rem;
+    /* ikon için boşluk */
+    color: #407499;
+}
+
+/* Sol tarafa renkli yuvarlak ikon */
+.implant-section h2::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 1rem;
+    height: 1rem;
+    background-color: #a7bfd9;
+    /* mavi renkli yuvarlak */
+    border-radius: 50%;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+}
+
+
+.implant-detail h2 {
+    font-size: 1.8rem;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    position: relative;
+    padding-left: 2rem;
+    /* ikon için boşluk */
+    color: #407499;
+}
+
+/* Sol tarafa renkli yuvarlak ikon */
+.implant-detail h2::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 1rem;
+    height: 1rem;
+    background-color: #407499;
+    /* mavi renkli yuvarlak */
+    border-radius: 50%;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+}
+
+.implant-detail img {
+    display: block;
+    /* ortalamak için block */
+    max-width: 180px;
+    /* resim boyutunu kısıtla */
+    width: 100%;
+    /* küçük ekranlarda taşmasın */
+    height: auto;
+    /* oranı koru */
+    margin: 2rem auto 0;
+    /* üstten boşluk + ortalama */
+
+    position: relative;
+    left: 130%;
+}

@@ -1,0 +1,233 @@
+/* ================== Topbar ================== */
+.topbar {
+    width: 100%;
+    height: 80px;
+    /* biraz daha büyük */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    background: #9dc4da;
+    opacity: 0.90;
+    /* okunabilirlik için arttırdım */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+    -webkit-backdrop-filter: saturate(180%) blur(10px);
+    backdrop-filter: saturate(180%) blur(10px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+    transition: background-color 0.25s ease, height 0.25s ease, opacity 0.25s ease, transform 0.3s ease;
+}
+
+/* Wrapper */
+.topbar .wrapper {
+    width: 90%;
+    max-width: 1200px;
+    /* daha geniş */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    /* kenarlardan boşluk */
+}
+
+/* Sol menü */
+.topbar .left {
+    display: flex;
+    gap: 60px;
+    /* daha ferah */
+    position: relative;
+    /* dropdown için gerekli */
+}
+
+.topbar .left a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 700;
+    font-size: 1.2rem;
+    /* yazılar büyütüldü */
+    letter-spacing: 0.5px;
+    transition: color 0.3s;
+}
+
+.topbar .left a:hover {
+    color: #00bfff;
+}
+
+/* Sağ menü */
+.topbar .right {
+    display: flex;
+    gap: 70px;
+    /* biraz daha açık */
+}
+
+.topbar .right a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 700;
+    font-size: 1.2rem;
+    /* büyütüldü */
+    letter-spacing: 0.5px;
+    transition: color 0.3s;
+}
+
+.topbar .right a:hover {
+    color: #00bfff;
+}
+
+/* Ortadaki logo */
+.topbar .center img {
+    height: 70px;
+    /* logoyu biraz büyüttüm */
+}
+
+/* Menü butonu (mobil için) */
+.menu-toggle {
+    position: fixed;
+    top: 18px;
+    right: 20px;
+    background: #80bbdb;
+    color: #fff;
+    border: none;
+    font-size: 22px;
+    padding: 10px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    z-index: 1100;
+}
+
+/* Topbar gizleme/animasyon */
+.topbar.hidden {
+    transform: translateY(-100%);
+    transition: transform 0.3s ease;
+}
+
+/* Scroll sonrası stil */
+.topbar.scrolled {
+    height: 70px;
+    background: rgba(129, 166, 187, 0.9);
+    opacity: 1;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+}
+
+/* ================== Dropdown (Hizmetler) ================== */
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropbtn {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 700;
+    font-size: 1.2rem;
+    padding: 10px 15px;
+    cursor: pointer;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #97afbe;
+    min-width: 180px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+    border-radius: 5px;
+    overflow: hidden;
+
+}
+
+.dropdown-content a {
+    display: block;
+    padding: 10px 15px;
+    text-decoration: none;
+    color: black;
+    transition: background 0.3s;
+}
+
+.dropdown-content a:hover {
+    background-color: #f0f0f0;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+/* Aktif link vurgusu */
+.topbar .left a.active,
+.topbar .right a.active,
+.dropbtn.active {
+    color: #00bfff;
+}
+
+.topbar .left a.active::after,
+.topbar .right a.active::after,
+.dropbtn.active::after {
+    content: "";
+    display: block;
+    margin: 6px auto 0;
+    width: 60%;
+    height: 2px;
+    background: #00bfff;
+    border-radius: 2px;
+}
+
+/* ================== Responsive ================== */
+@media (max-width: 768px) {
+    .topbar {
+        height: 70px;
+    }
+
+    .topbar .left,
+    .topbar .right {
+        gap: 20px;
+        /* mobilde sıkıştırdım */
+    }
+
+    .topbar a,
+    .dropbtn {
+        font-size: 1rem;
+        /* mobilde daha dengeli */
+        margin: 0 5px;
+    }
+
+    .topbar .center img {
+        height: 50px;
+    }
+
+    .section-heading {
+        font-size: clamp(1.5rem, 6vw, 4rem);
+    }
+
+    /* Mobil dropdown menü (aç/kapa) */
+    .dropdown-content {
+        position: static;
+        display: none;
+        background-color: #b1cddc;
+        box-shadow: none;
+    }
+
+    .dropdown.active .dropdown-content {
+        display: block;
+    }
+
+    .dropdown-content a {
+        color: #fff;
+        padding: 10px 0;
+    }
+
+    .dropdown-content a:hover {
+        background-color: #00bfff;
+    }
+
+    /* Mobilde arkaplan biraz daha opak olsun */
+    .topbar,
+    .topbar.scrolled {
+        background: rgba(129, 166, 187, 0.95);
+        -webkit-backdrop-filter: saturate(180%) blur(8px);
+        backdrop-filter: saturate(180%) blur(8px);
+    }
+}

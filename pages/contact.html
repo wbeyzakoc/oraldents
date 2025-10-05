@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../public/css/index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <title>OralDentist</title>
+    <style>
+        body,
+        html {
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+        }
+
+        section {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+
+        #canvas3d {
+            width: 100%;
+            height: 500px;
+            display: block;
+        }
+
+        .section-heading {
+            font-size: 2.5rem;
+            margin-top: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Topbar -->
+    <div class="topbar" id="topbar">
+        <div class="wrapper">
+            <div class="left">
+                <a href="../index.html">ANA SAYFA</a>
+
+                <!-- Hizmetler Dropdown -->
+                <div class="dropdown">
+                    <a href="#services" class="dropbtn">HİZMETLER</a>
+                    <div class="dropdown-content">
+                        <a href="pedodonti.html">Pedodonti</a>
+
+                        <a href="implant.html">İmplant</a>
+                        <a href="ortodonti.html">Ortodonti</a>
+                        <a href="endodonti.html">Endodonti</a>
+                        <a href="estetik.html">Diş Estetiği</a>
+                        <a href="periodonti.html">Periodonti</a>
+                        <a href="cene.html">Çene Cerrahisi</a>
+                    </div>
+                </div>
+            </div>
+            <div class="center">
+                <img src="../public/img/logo.png" alt="logo">
+            </div>
+            <div class="right">
+                <a href="../index.html#team">KADRO</a>
+                <a href="contact.html">İLETİŞİM</a>
+            </div>
+        </div>
+    </div>
+    <button class="menu-toggle" id="menuToggle">
+        <i class="fa-solid fa-bars"></i>
+    </button>
+
+
+
+
+
+
+
+    <div class="maincontact">
+        <video autoplay muted loop playsinline class="bg-video">
+            <source src="../public/img/contact.mp4" type="video/mp4">
+        </video>
+
+    </div>
+
+
+
+
+    <div class="container">
+        <header class="header">
+            <h1><i class="fas fa-tooth"></i> Oral Diş Kliniği</h1>
+            <p>Profesyonel diş bakımı için randevu alın</p>
+        </header>
+
+        <div class="tabs">
+            <button class="tab-button active" onclick="showTab('appointment')">
+                <i class="fas fa-calendar-alt"></i> Randevu Al
+            </button>
+            <button class="tab-button" onclick="showTab('pricing')">
+                <i class="fas fa-dollar-sign"></i> Fiyat Al
+            </button>
+        </div>
+
+        <div id="appointment" class="tab-content active">
+            <div class="form-container">
+                <h2><i class="fas fa-calendar-check"></i> Randevu Al</h2>
+                <form id="appointmentForm">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label><i class="fas fa-user"></i> Ad Soyad</label>
+                            <input type="text" id="appointmentName" required>
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-envelope"></i> E-posta</label>
+                            <input type="email" id="appointmentEmail" required>
+                        </div>
+                    </div>
+
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label><i class="fas fa-phone"></i> Telefon</label>
+                            <input type="tel" id="appointmentPhone" required>
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-calendar"></i> Tarih</label>
+                            <input type="date" id="appointmentDate" required>
+                        </div>
+                    </div>
+
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label><i class="fas fa-stethoscope"></i> Branş</label>
+                            <select id="appointmentBranch" required>
+                                <option value="">Branş seçiniz</option>
+                                <option value="genel">Genel Diş Hekimliği</option>
+                                <option value="ortodonti">Ortodonti</option>
+                                <option value="prostodonti">Prostodonti</option>
+                                <option value="endodonti">Endodonti</option>
+                                <option value="periodontoloji">Periodontoloji</option>
+                                <option value="oral-cerrahi">Oral Cerrahi</option>
+                                <option value="pedodonti">Pedodonti</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <!-- Boş alan - sadece branş için -->
+                        </div>
+                    </div>
+
+                    <div class="form-grid">
+                        <div class="form-group full">
+                            <label><i class="fas fa-comment"></i> Mesaj (İsteğe bağlı)</label>
+                            <textarea id="appointmentMessage"></textarea>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="submit-btn">
+                        <i class="fas fa-paper-plane"></i> Randevu Al
+                    </button>
+                </form>
+            </div>
+        </div>
+
+        <div id="pricing" class="tab-content">
+            <div class="form-container">
+                <h2><i class="fas fa-calculator"></i> Fiyat Al</h2>
+                <form id="pricingForm">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label><i class="fas fa-user"></i> Ad</label>
+                            <input type="text" id="pricingName" required>
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-user"></i> Soyad</label>
+                            <input type="text" id="pricingSurname" required>
+                        </div>
+                    </div>
+
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label><i class="fas fa-envelope"></i> E-posta</label>
+                            <input type="email" id="pricingEmail" required>
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-phone"></i> Telefon</label>
+                            <input type="tel" id="pricingPhone" required>
+                        </div>
+                    </div>
+
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label><i class="fas fa-stethoscope"></i> Branş</label>
+                            <select id="pricingBranch" required>
+                                <option value="">Branş seçiniz</option>
+                                <option value="genel">Genel Diş Hekimliği</option>
+                                <option value="ortodonti">Ortodonti</option>
+                                <option value="prostodonti">Prostodonti</option>
+                                <option value="endodonti">Endodonti</option>
+                                <option value="periodontoloji">Periodontoloji</option>
+                                <option value="oral-cerrahi">Oral Cerrahi</option>
+                                <option value="pedodonti">Pedodonti</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <!-- Boş alan -->
+                        </div>
+                    </div>
+
+                    <div class="form-grid">
+                        <div class="form-group full">
+                            <label><i class="fas fa-camera"></i> Diş Fotoğrafı</label>
+                            <div class="file-upload">
+                                <input type="file" id="dentalPhoto" accept="image/*" required>
+                                <div class="file-upload-area" onclick="document.getElementById('dentalPhoto').click()">
+                                    <i class="fas fa-cloud-upload-alt"></i>
+                                    <p>Fotoğraf yüklemek için tıklayın</p>
+                                    <span>PNG, JPG, JPEG - Max 5MB</span>
+                                </div>
+                                <div id="filePreview" class="file-preview" style="display:none;">
+                                    <img id="previewImage" src="" alt="Önizleme">
+                                    <button type="button" onclick="removeFile()" class="remove-file">
+                                        <i class="fas fa-times"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-grid">
+                        <div class="form-group full">
+                            <label><i class="fas fa-comment"></i> Açıklama</label>
+                            <textarea id="pricingMessage"></textarea>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="submit-btn">
+                        <i class="fas fa-calculator"></i> Fiyat Al
+                    </button>
+                </form>
+            </div>
+        </div>
+
+        <div id="successMessage" class="success-message" style="display:none;">
+            <i class="fas fa-check-circle"></i>
+            <h3>Başarılı!</h3>
+            <p id="successText"></p>
+        </div>
+    </div>
+
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div class="pg-footer">
+        <footer class="footer">
+            <svg class="footer-wave-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 100"
+                preserveAspectRatio="none">
+                <path class="footer-wave-path"
+                    d="M851.8,100c125,0,288.3-45,348.2-64V0H0v44c3.7-1,7.3-1.9,11-2.9C80.7,22,151.7,10.8,223.5,6.3C276.7,2.9,330,4,383,9.8 c52.2,5.7,103.3,16.2,153.4,32.8C623.9,71.3,726.8,100,851.8,100z">
+                </path>
+            </svg>
+
+            <div class="footer-content">
+
+                <div class="footer-content-column">
+                    <div class="footer-logo">
+                        <a class="footer-logo-link" href="#">
+                            <img src="../public/img/logo.png" alt="Logo" class="footer-logo-img">
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-content-column">
+                    <div class="footer-menu">
+                        <h2 class="footer-menu-name">Kliniğimiz</h2>
+                        <ul class="footer-menu-list">
+                            <li><a href="#">Diş Bülteni</a></li>
+                            <li><a href="#">Kadro</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-menu">
+                        <h2 class="footer-menu-name">Legal</h2>
+                        <ul class="footer-menu-list">
+                            <li><a href="#">Gizlilik Hakkı</a></li>
+                            <li><a href="#">Kullanım Hakkı</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="footer-content-column">
+                    <div class="footer-call-to-action">
+                        <h2 class="footer-call-to-action-title">İletişime Geçin</h2>
+                        <a class="footer-call-to-action-button" href="#">Randevu Alın</a>
+                    </div>
+                    <div class="footer-call-to-action">
+                        <h2 class="footer-call-to-action-title">Bizi Arayın</h2>
+                        <p><a class="footer-call-to-action-link" href="tel:02164553922">0216 455 39 22</a></p>
+                    </div>
+                </div>
+
+                <div class="footer-content-column">
+                    <div class="footer-social-links">
+                        <a class="footer-social-link" href="https://instagram.com/" target="_blank">Instagram</a>
+                        <a class="footer-social-link" href="#">Twitter</a>
+                        <a class="footer-social-link" href="#">Youtube</a>
+                        <a class="footer-social-link" href="#">WhatsApp</a>
+                    </div>
+                </div>
+
+            </div>
+
+
+
+
+
+            <div class="footer-copyright">
+                <p>©2025 | Designed By: Beyza Koç | All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+
+
+
+    <!-- Lenis JS -->
+    <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.23/bundled/lenis.min.js"></script>
+    <!-- Three.js r146 + GLTFLoader -->
+    <script src="https://cdn.jsdelivr.net/npm/three@0.146.0/build/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.146.0/examples/js/loaders/GLTFLoader.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/examples/js/controls/OrbitControls.js"></script>
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <!-- Site JS -->
+    <script src="../public/js/topbar.js"></script>
+    <script src="../public/js/enter.js"></script>
+    <script src="../public/js/teeth3d.js"></script>
+    <script src="../public/js/sayac.js"></script>
+    <script src="../public/js/typing.js"></script>
+    <script src="../public/js/hizmetler.js"></script>
+    <script src="../public/js/beforeafter.js"></script>
+
+    <script src="../public/js/estetikgiris.js"></script>
+
+    <script src="../public/js/detay.js"></script>
+    <script src="../public/js/mail.js"></script>
+    <script src="../public/js/contact.js"></script>
+</body>
+
+</html>

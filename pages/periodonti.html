@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../public/css/index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <title>OralDentist</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <style>
+        body,
+        html {
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+        }
+
+        section {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+
+        #canvas3d {
+            width: 100%;
+            height: 500px;
+            display: block;
+        }
+
+        .section-heading {
+            font-size: 2.5rem;
+            margin-top: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Topbar -->
+    <div class="topbar" id="topbar">
+        <div class="wrapper">
+            <div class="left">
+                <a href="../index.html">ANA SAYFA</a>
+
+                <!-- Hizmetler Dropdown -->
+                <div class="dropdown">
+                    <a href="#services" class="dropbtn">HİZMETLER</a>
+                    <div class="dropdown-content">
+                        <a href="pedodonti.html">Pedodonti</a>
+
+                        <a href="implant.html">İmplant</a>
+                        <a href="ortodonti.html">Ortodonti</a>
+                        <a href="endodonti.html">Endodonti</a>
+                        <a href="estetik.html">Diş Estetiği</a>
+                        <a href="periodonti.html">Periodonti</a>
+                        <a href="cene.html">Çene Cerrahisi</a>
+                    </div>
+                </div>
+            </div>
+            <div class="center">
+                <img src="../public/img/logo.png" alt="logo">
+            </div>
+            <div class="right">
+                <a href="../index.html#team">KADRO</a>
+
+                <a href="contact.html">İLETİŞİM</a>
+            </div>
+        </div>
+    </div>
+    <button class="menu-toggle" id="menuToggle">
+        <i class="fa-solid fa-bars"></i>
+    </button>
+
+
+
+
+    <section class="implant-section">
+        <!-- SOL: Before After Slider -->
+        <div class="implant-slider">
+            <div id="container" aria-label="Before and after image slider">
+                <div class="img-wrapper">
+                    <img src="../public/img/peribefore.jpeg" alt="Before">
+                </div>
+                <div class="img-wrapper">
+                    <img src="../public/img/periafter.jpg" alt="After">
+                </div>
+                <div id="line"></div>
+                <input id="slider" type="range" min="0" max="100" value="50">
+            </div>
+        </div>
+
+        <!-- SAĞ: Yazı Alanı -->
+        <div class="implant-text">
+            <h5>Periodontoloji</h5>
+            <h2>Diş Eti Hastalıkları</h2>
+            <p>
+                Ağız içerisindeki pek çok doku sağlığın korunması için kritik öneme sahiptir. Dişleri çepeçevre sararak
+                destekleyen diş etleri, bu kapsamda oldukça önemli bir doku olarak karşımıza çıkar. Bu dokularda meydana
+                gelen iltihabi durumlar ise diş eti hastalıkları olarak adlandırılır ve enfeksiyonun yayılım alanlarına
+                göre gingivitis ya da periodontitis olarak ikiye ayrılır.
+
+
+            </p>
+            <p>
+                Diş etinde inflamasyonun oluşması bölgedeki yumuşak dokuların yıkıma uğramasına neden olabilir. Bunun
+                yanı sıra çevrelediği kemik dokusunda enfeksiyon gelişimine zemin oluşturarak çene kemiklerinin yıkımına
+                da sebebiyet verebilir. Dişleri destekleyen bu yapıların yıkılması aynı zamanda
+                dişlerin ağız içerisinde sağlıklı bir şekilde tutulabilmesini zorlaştırır. Destek dokunun eksikliğine
+                bağlı olarak meydana gelen bu durum, diş kayıplarının ortalama %70’inden sorumlu olduğu için dişlerin
+                korunmasında oldukça önemlidir.
+        </div>
+
+    </section>
+
+
+
+
+
+    <div class="mainp"></div>
+
+
+
+    <section class="slideshow-section">
+        <div class="slideshow">
+
+
+            <div class="slide" style="--i:0;">
+                <h2>Diş Eti <span><br>İltihabı</span></h2>
+                <img src="../public/img/et1.jpg" alt="image1" />
+            </div>
+
+            <div class="slide" style="--i:1;">
+                <h2>Gingivektomi<span><br>Gingivoplasti</span></h2>
+                <img src="../public/img/et2.jpg" alt="image2" />
+            </div>
+
+            <div class="slide" style="--i:2;">
+                <h2>Subgingival <span><br>Küretaj</span></h2>
+                <img src="../public/img/et3.jpg" alt="image3" />
+            </div>
+
+            <div class="slide" style="--i:3;">
+                <h2>Flep<span><br>Operasyon</span></h2>
+                <img src="../public/img/et4.jpg" alt="image4" />
+            </div>
+
+            <div class="slide" style="--i:4;">
+                <h2>Diş Eti <span><br>İltihabı</span></h2>
+                <img src="../public/img/et1.jpg" alt="image1" />
+            </div>
+
+            <div class="slide" style="--i:5;">
+                <h2>Gingivektomi<span><br>Gingivoplasti</span></h2>
+                <img src="../public/img/et2.jpg" alt="image2" />
+            </div>
+
+            <div class="slide" style="--i:6;">
+                <h2>Subgingival <span><br>Küretaj</span></h2>
+                <img src="../public/img/et3.jpg" alt="image3" />
+            </div>
+
+            <div class="slide" style="--i:7;">
+                <h2>Flep<span><br>Operasyon</span></h2>
+                <img src="../public/img/et4.jpg" alt="image4" />
+            </div>
+
+
+            <div class="slide" style="--i:8;">
+                <h2>Diş Eti <span><br>İltihabı</span></h2>
+                <img src="../public/img/et1.jpg" alt="image1" />
+            </div>
+
+            <div class="slide" style="--i:9;">
+                <h2>Gingivektomi<span><br>Gingivoplasti</span></h2>
+                <img src="../public/img/et2.jpg" alt="image2" />
+            </div>
+
+            <div class="slide" style="--i:10;">
+                <h2>Subgingival <span><br>Küretaj</span></h2>
+                <img src="../public/img/et3.jpg" alt="image3" />
+            </div>
+
+            <div class="slide" style="--i:11;">
+                <h2>Flep<span><br>Operasyon</span></h2>
+                <img src="../public/img/et4.jpg" alt="image4" />
+            </div>
+
+
+            <div class="slide" style="--i:12;">
+                <h2>Diş Eti <span><br>İltihabı</span></h2>
+                <img src="../public/img/et1.jpg" alt="image1" />
+            </div>
+
+            <div class="slide" style="--i:13;">
+                <h2>Gingivektomi<span><br>Gingivoplasti</span></h2>
+                <img src="../public/img/et2.jpg" alt="image2" />
+            </div>
+
+            <div class="slide" style="--i:14;">
+                <h2>Subgingival <span><br>Küretaj</span></h2>
+                <img src="../public/img/et3.jpg" alt="image3" />
+            </div>
+
+            <div class="slide" style="--i:15;">
+                <h2>Flep<span><br>Operasyon</span></h2>
+                <img src="../public/img/et4.jpg" alt="image4" />
+            </div>
+
+
+            <div class="slide" style="--i:16;">
+                <h2>Diş Eti <span><br>İltihabı</span></h2>
+                <img src="../public/img/et1.jpg" alt="image1" />
+            </div>
+
+            <div class="slide" style="--i:17;">
+                <h2>Gingivektomi<span><br>Gingivoplasti</span></h2>
+                <img src="../public/img/et2.jpg" alt="image2" />
+            </div>
+
+            <div class="slide" style="--i:18;">
+                <h2>Subgingival <span><br>Küretaj</span></h2>
+                <img src="../public/img/et3.jpg" alt="image3" />
+            </div>
+
+            <div class="slide" style="--i:19;">
+                <h2>Flep<span><br>Operasyon</span></h2>
+                <img src="../public/img/et4.jpg" alt="image4" />
+            </div>
+
+
+            <div class="slide" style="--i:20;">
+                <h2>Diş Eti <span><br>İltihabı</span></h2>
+                <img src="../public/img/et1.jpg" alt="image1" />
+            </div>
+
+            <div class="slide" style="--i:21;">
+                <h2>Gingivektomi<span>Gingivoplasti</span></h2>
+                <img src="../public/img/et2.jpg" alt="image2" />
+            </div>
+
+            <div class="slide" style="--i:22;">
+                <h2>Subgingival <span>Küretaj</span></h2>
+                <img src="../public/img/et3.jpg" alt="image3" />
+            </div>
+
+            <div class="slide" style="--i:23;">
+                <h2>Flep<span>Operasyon</span></h2>
+                <img src="../public/img/et4.jpg" alt="image4" />
+            </div>
+
+
+            <div class="slide" style="--i:24;">
+                <h2>Diş Eti <span>İltihabı</span></h2>
+                <img src="../public/img/et1.jpg" alt="image1" />
+            </div>
+
+            <div class="slide" style="--i:25;">
+                <h2>Gingivektomi<span>Gingivoplasti</span></h2>
+                <img src="../public/img/et2.jpg" alt="image2" />
+            </div>
+
+            <div class="slide" style="--i:26;">
+                <h2>Subgingival <span>Küretaj</span></h2>
+                <img src="../public/img/et3.jpg" alt="image3" />
+            </div>
+
+            <div class="slide" style="--i:27;">
+                <h2>Flep<span>Operasyon</span></h2>
+                <img src="../public/img/et4.jpg" alt="image4" />
+            </div>
+
+
+            <div class="slide" style="--i:28;">
+                <h2>Diş Eti <span>İltihabı</span></h2>
+                <img src="../public/img/et1.jpg" alt="image1" />
+            </div>
+
+            <div class="slide" style="--i:29;">
+                <h2>Gingivektomi<span>Gingivoplasti</span></h2>
+                <img src="../public/img/et2.jpg" alt="image2" />
+            </div>
+
+            <div class="slide" style="--i:30;">
+                <h2>Subgingival <span>Küretaj</span></h2>
+                <img src="../public/img/et3.jpg" alt="image3" />
+            </div>
+
+            <div class="slide" style="--i:31;">
+                <h2>Flep<span>Operasyon</span></h2>
+                <img src="../public/img/et4.jpg" alt="image4" />
+            </div>
+
+
+            <div class="slide" style="--i:32;">
+                <h2>Diş Eti <span>İltihabı</span></h2>
+                <img src="../public/img/et1.jpg" alt="image1" />
+            </div>
+
+            <div class="slide" style="--i:33;">
+                <h2>Gingivektomi<span>Gingivoplasti</span></h2>
+                <img src="../public/img/et2.jpg" alt="image2" />
+            </div>
+
+            <div class="slide" style="--i:34;">
+                <h2>Subgingival <span>Küretaj</span></h2>
+                <img src="../public/img/et3.jpg" alt="image3" />
+            </div>
+
+            <div class="slide" style="--i:35;">
+                <h2>Flep<span>Operasyon</span></h2>
+                <img src="../public/img/et4.jpg" alt="image4" />
+            </div>
+
+
+            <div class="slide" style="--i:36;">
+                <h2>Diş Eti <span>İltihabı</span></h2>
+                <img src="../public/img/et1.jpg" alt="image1" />
+            </div>
+
+            <div class="slide" style="--i:37;">
+                <h2>Gingivektomi<span>Gingivoplasti</span></h2>
+                <img src="../public/img/et2.jpg" alt="image2" />
+            </div>
+
+            <div class="slide" style="--i:38;">
+                <h2>Subgingival <span>Küretaj</span></h2>
+                <img src="../public/img/et3.jpg" alt="image3" />
+            </div>
+
+            <div class="slide" style="--i:39;">
+                <h2>Flep<span><span>Operasyon</span></span></h2>
+                <img src="../public/img/et4.jpg" alt="image4" />
+            </div>
+
+
+            <div class="slide" style="--i:40;">
+                <h2>Diş Eti <span>İltihabı</span></h2>
+                <img src="../public/img/et1.jpg" alt="image1" />
+            </div>
+
+            <div class="slide" style="--i:41;">
+                <h2>Gingivektomi<span>Gingivoplasti</span></h2>
+                <img src="../public/img/et2.jpg" alt="image2" />
+            </div>
+
+            <div class="slide" style="--i:42;">
+                <h2>Subgingival <span>Küretaj</span></h2>
+                <img src="../public/img/et3.jpg" alt="image3" />
+            </div>
+
+            <div class="slide" style="--i:43;">
+                <h2>Flep<span>Operasyon</span></h2>
+                <img src="../public/img/et4.jpg" alt="image4" />
+            </div>
+
+
+
+        </div>
+        <div class="slide-text">
+            <h2>Diş Eti Hastalıkları ve Tedavileri</h2>
+            <p><strong>Diş Eti İltihabı (Gingivitis):</strong> Diş eti iltihabı, bakteriyel plak ve tartar birikimi
+                nedeniyle diş etlerinin iltihaplanmasıdır. Diş etlerinde kızarıklık, şişlik ve kanama görülebilir.
+                Düzenli fırçalama, diş ipi ve profesyonel temizlik önleyici yöntemlerdir.</p>
+            <br>
+            <p><strong>Gingivektomi ve Gingivoplasti:</strong> Gingivektomi, hastalıklı veya fazla diş eti dokusunun
+                cerrahi olarak çıkarılmasıdır. Gingivoplasti ise diş etinin estetik olarak
+                şekillendirilmesidir. Bu işlemler derin diş eti ceplerinin temizliği ve düzgün diş eti konturu için
+                uygulanır.</p>
+            <br>
+            <p><strong>Subgingival Küretaj:</strong> Diş eti altındaki diş kök yüzeyinde biriken bakteri ve tartarın
+                temizlenmesini sağlayan bir tedavi yöntemidir. Periodontitis gibi ileri düzey hastalıklarda
+                uygulanır ve dişlerin destek dokularının kaybını önler.</p>
+            <br>
+            <p><strong>Flep Operasyonu:</strong> İleri düzey diş eti hastalıklarında diş etini dişten geçici olarak
+                ayırarak kök yüzeyini ve kemik yapısını temizlemeye yarayan cerrahi bir yöntemdir. Diş eti ceplerini
+                azaltır ve kemik kaybını önlemeye yardımcı olur.</p>
+        </div>
+
+
+
+
+
+
+    </section>
+
+
+
+
+
+
+    <div style="text-align: center; font-size: 39px; color: #346290; font-weight: bold;">
+        Periodontoloji Sık Sorulan Sorular
+    </div>
+
+    <br><br><br>
+
+    <div class="content">
+
+        <div class="faq-item">
+            <input type="checkbox" id="question1" class="questions">
+            <label for="question1" class="question">
+                <span class="plus">+</span>
+                Diş etlerim çok kolay kanıyor, bu normal mi?
+            </label>
+            <div class="answers">
+                Hayır, diş eti kanaması genellikle diş eti iltihabının (gingivitis) ilk belirtisidir. Düzenli fırçalama
+                ve diş taşı temizliğiyle erken dönemde tedavi edilebilir.
+                Eğer kanama uzun süredir devam ediyorsa periodontolojik bir muayene yapılmalıdır.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <input type="checkbox" id="question2" class="questions">
+            <label for="question2" class="question">
+                <span class="plus">+</span>
+                Diş etlerim çekildi, geri gelir mi?
+            </label>
+            <div class="answers">
+                Diş eti çekilmesi erken dönemde durdurulabilir, ancak tamamen eski haline dönmesi genellikle mümkün
+                değildir.
+                İleri çekilmelerde diş eti grefti (doku ekleme) gibi cerrahi işlemlerle estetik ve fonksiyonel iyileşme
+                sağlanabilir.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <input type="checkbox" id="question3" class="questions">
+            <label for="question3" class="question">
+                <span class="plus">+</span>
+                Diş taşı temizliği dişlere zarar verir mi?
+            </label>
+            <div class="answers">
+                Hayır, doğru ekipman ve teknikle yapılan diş taşı temizliği dişlere zarar vermez.
+                Aksine diş taşlarının uzaklaştırılması, diş eti sağlığını korumanın en etkili yollarından biridir.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <input type="checkbox" id="question4" class="questions">
+            <label for="question4" class="question">
+                <span class="plus">+</span>
+                Diş eti hastalığı neden olur? Sadece diş fırçalamamak mı sebep olur?
+            </label>
+            <div class="answers">
+                Diş eti hastalıklarının temel nedeni bakteriyel plağın birikimidir. Ancak sigara kullanımı, stres,
+                hormonal değişiklikler, sistemik hastalıklar
+                (örneğin diyabet) ve genetik yatkınlık da diş eti hastalıklarını artırabilir.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <input type="checkbox" id="question5" class="questions">
+            <label for="question5" class="question">
+                <span class="plus">+</span>
+                Diş eti tedavisi ağrılı bir işlem midir?
+            </label>
+            <div class="answers">
+                Hayır. Çoğu diş eti tedavisi lokal anestezi altında yapılır ve ağrı hissedilmez.
+                Tedavi sonrası hafif hassasiyet olabilir, ancak bu durum genellikle birkaç gün içinde geçer.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <input type="checkbox" id="question6" class="questions">
+            <label for="question6" class="question">
+                <span class="plus">+</span>
+                Diş eti hastalığı tedavi edilmezse ne olur?
+            </label>
+            <div class="answers">
+                Tedavi edilmezse hastalık ilerleyerek dişleri destekleyen kemik dokusunda kayba neden olabilir.
+                Bu durum dişlerin sallanmasına ve hatta diş kaybına kadar ilerleyebilir.
+                Bu yüzden erken tanı ve düzenli kontroller çok önemlidir.
+            </div>
+        </div>
+
+    </div>
+
+    <div style="height: 200px;"></div>
+
+
+
+    <div class="pg-footer">
+        <footer class="footer">
+            <svg class="footer-wave-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 100"
+                preserveAspectRatio="none">
+                <path class="footer-wave-path"
+                    d="M851.8,100c125,0,288.3-45,348.2-64V0H0v44c3.7-1,7.3-1.9,11-2.9C80.7,22,151.7,10.8,223.5,6.3C276.7,2.9,330,4,383,9.8 c52.2,5.7,103.3,16.2,153.4,32.8C623.9,71.3,726.8,100,851.8,100z">
+                </path>
+            </svg>
+
+            <div class="footer-content">
+
+                <div class="footer-content-column">
+                    <div class="footer-logo">
+                        <a class="footer-logo-link" href="#">
+                            <img src="../public/img/logo.png" alt="Logo" class="footer-logo-img">
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-content-column">
+                    <div class="footer-menu">
+                        <h2 class="footer-menu-name">Kliniğimiz</h2>
+                        <ul class="footer-menu-list">
+                            <li><a href="#">Diş Bülteni</a></li>
+                            <li><a href="#">Kadro</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-menu">
+                        <h2 class="footer-menu-name">Legal</h2>
+                        <ul class="footer-menu-list">
+                            <li><a href="#">Gizlilik Hakkı</a></li>
+                            <li><a href="#">Kullanım Hakkı</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="footer-content-column">
+                    <div class="footer-call-to-action">
+                        <h2 class="footer-call-to-action-title">İletişime Geçin</h2>
+                        <a class="footer-call-to-action-button" href="#">Randevu Alın</a>
+                    </div>
+                    <div class="footer-call-to-action">
+                        <h2 class="footer-call-to-action-title">Bizi Arayın</h2>
+                        <p><a class="footer-call-to-action-link" href="tel:02164553922">0216 455 39 22</a></p>
+                    </div>
+                </div>
+
+                <div class="footer-content-column">
+                    <div class="footer-social-links">
+                        <a class="footer-social-link" href="https://instagram.com/" target="_blank">Instagram</a>
+                        <a class="footer-social-link" href="#">Twitter</a>
+                        <a class="footer-social-link" href="#">Youtube</a>
+                        <a class="footer-social-link" href="#">WhatsApp</a>
+                    </div>
+                </div>
+
+            </div>
+
+
+
+
+
+            <div class="footer-copyright">
+                <p>©2025 | Designed By: Beyza Koç | All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+
+
+
+    <!-- Lenis JS -->
+    <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.23/bundled/lenis.min.js"></script>
+    <!-- Three.js r146 + GLTFLoader -->
+    <script src="https://cdn.jsdelivr.net/npm/three@0.146.0/build/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.146.0/examples/js/loaders/GLTFLoader.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/examples/js/controls/OrbitControls.js"></script>
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <!-- Site JS -->
+    <script src="../public/js/topbar.js"></script>
+    <script src="../public/js/enter.js"></script>
+    <script src="../public/js/teeth3d.js"></script>
+    <script src="../public/js/sayac.js"></script>
+    <script src="../public/js/typing.js"></script>
+    <script src="../public/js/hizmetler.js"></script>
+
+
+    <script src="../public/js/beforeafter.js"></script>
+    <script src="../public/js/slider.js"></script>
+    <script src="../public/js/slider.js"></script>
+    <script src="../public/js/pedohizmet.js"></script>
+    <script src="../public/js/parallax.js"></script>
+    <script src="../public/js/implantdetay.js"></script>
+    <script src="../public/js/periodonti3.js"></script>
+</body>
+
+</html>

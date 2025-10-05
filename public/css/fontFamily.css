@@ -1,0 +1,43 @@
+/* google fonts including area */
+@import url('https://fonts.googleapis.com/css2?family=Kalnia:wght@100..700&family=Lora:ital,wght@0,400..700;1,400..700&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Story+Script&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Satisfy&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Arvo:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Cascadia+Code:ital,wght@0,200..700;1,200..700&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Gloria+Hallelujah&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Pangolin&display=swap');
+
+
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+/*
+? google fonts using area
+
+*regular type:
+font-family: "Kalnia", serif;
+font-family: "Arvo", serif;
+font-family: "Cascadia Code", sans-serif;
+font-family: "Archivo Black", sans-serif;
+font-family: "Josefin Sans", sans-serif;
+*italic type:
+font-family: "Story Script", sans-serif;
+font-family: "Satisfy", cursive;
+font-family: "Dancing Script", cursive;
+
+*Monospace type:
+ font-family: "Gloria Hallelujah", cursive;
+  font-family: "Pangolin", cursive;
+ 
+
+*/

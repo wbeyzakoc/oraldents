@@ -1,0 +1,117 @@
+.kadro {
+    display: flex;
+    justify-content: center;
+    width: 100vw;
+    background-color: #d1ecf8;
+    padding: 60px 0 40px 0;
+    /* üstten 60px boşluk ekledik */
+}
+
+.kadro .container {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    justify-content: center;
+    gap: 10px;
+}
+
+.kadro .container>div {
+    flex: 1 1 8%;
+    min-width: 100px;
+    height: 500px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 12px;
+    cursor: pointer;
+    box-shadow: 1px 5px 15px #4a8db7;
+    transition: all 0.5s ease-in-out;
+}
+
+/* Arka plan resimleri (6 kutu) */
+.kadro .container>div:nth-of-type(1) {
+    background: url('../img/d1.png') center/cover no-repeat;
+}
+
+.kadro .container>div:nth-of-type(2) {
+    background: url('../img/d2.png') center/cover no-repeat;
+}
+
+.kadro .container>div:nth-of-type(3) {
+    background: url('../img/d3.png') center/cover no-repeat;
+}
+
+.kadro .container>div:nth-of-type(4) {
+    background: url('../img/d4.png') center/cover no-repeat;
+}
+
+/* Yeni eklenen 5. ve 6. kutular */
+.kadro .container>div:nth-of-type(5) {
+    background: url('../img/d5.png') center/cover no-repeat;
+}
+
+.kadro .container>div:nth-of-type(6) {
+    background: url('../img/d6.png') center/cover no-repeat;
+}
+
+/* Hover efekti */
+.kadro .container>div:hover {
+    flex: 1 1 25%;
+    transform: translateY(-5px);
+    box-shadow: 1px 5px 20px #4086c8;
+}
+
+/* İçerik kutusu */
+.kadro .content {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    padding: 15px;
+    text-align: center;
+    background: linear-gradient(0deg, rgba(105, 172, 255, 0.7) 0%, rgba(169, 201, 216, 0) 100%);
+    color: #ffffff;
+    transform: translateY(100%);
+    opacity: 0;
+    transition: all 0.5s ease-in-out;
+}
+
+.kadro .container>div:hover .content {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+.kadro .content h2 {
+    font-size: 40px;
+    /* Başlık boyutu */
+    font-weight: 600;
+    /* Kalınlık */
+    color: #ffffff;
+}
+
+.kadro .content span {
+    font-size: 25px;
+    /* Alt yazı boyutu */
+    font-weight: 400;
+    color: #ffffff;
+}
+
+.kadro .section-header h1 {
+    font-size: 70px;
+    font-weight: 700;
+    color: #4c7eaf;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+    position: relative;
+    top: -80px;
+}
+
+
+.kadro .section-header p {
+    font-size: 25px;
+    font-weight: 400;
+    color: #658498;
+    margin: 0 auto;
+    max-width: 800px;
+    line-height: 1.5;
+    position: relative;
+    top: -40px;
+}

@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../public/css/index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <title>OralDentist</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <style>
+        body,
+        html {
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+        }
+
+        section {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+
+        #canvas3d {
+            width: 100%;
+            height: 500px;
+            display: block;
+        }
+
+        .section-heading {
+            font-size: 2.5rem;
+            margin-top: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Topbar -->
+    <div class="topbar" id="topbar">
+        <div class="wrapper">
+            <div class="left">
+                <a href="../index.html">ANA SAYFA</a>
+
+                <!-- Hizmetler Dropdown -->
+                <div class="dropdown">
+                    <a href="#services" class="dropbtn">HİZMETLER</a>
+                    <div class="dropdown-content">
+                        <a href="pedodonti.html">Pedodonti</a>
+
+                        <a href="implant.html">İmplant</a>
+                        <a href="ortodonti.html">Ortodonti</a>
+                        <a href="endodonti.html">Endodonti</a>
+                        <a href="estetik.html">Diş Estetiği</a>
+                        <a href="periodonti.html">Periodonti</a>
+                        <a href="cene.html">Çene Cerrahisi</a>
+                    </div>
+                </div>
+            </div>
+            <div class="center">
+                <img src="../public/img/logo.png" alt="logo">
+            </div>
+            <div class="right">
+                <a href="../index.html#team">KADRO</a>
+                <a href="contact.html">İLETİŞİM</a>
+            </div>
+        </div>
+    </div>
+    <button class="menu-toggle" id="menuToggle">
+        <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <section class="implant-section">
+        <!-- SOL: Before After Slider -->
+        <div class="implant-slider">
+            <div id="container" aria-label="Before and after image slider">
+                <div class="img-wrapper">
+                    <img src="../public/img/ortobefore.jpg" alt="Before">
+                </div>
+                <div class="img-wrapper">
+                    <img src="../public/img/ortoafter.jpg" alt="After">
+                </div>
+                <div id="line"></div>
+                <input id="slider" type="range" min="0" max="100" value="50">
+            </div>
+        </div>
+        <!-- SAĞ: Yazı Alanı -->
+        <div class="implant-text">
+            <h5>Ortodonti</h5>
+            <h2>Ortodonti Diş Tedavisi</h2>
+            <p>
+                Dişlerin doğru kapanış ilişkilerine sahip olması fonksiyonların sürdürülebilirliği açısından oldukça
+                önemlidir. İlişkilerdeki bozulmalar çapraşıklıklara neden olarak ağız bakımının sürdürülmesini
+                zorlaştırabilir, estetik görünümde de önemli kayıplara neden olabilir. Bu problemlerin gözlendiği
+                kişilerde hem fonksiyondaki eksikliklerin tedavisi hem de ağız ve diş sağlığının sürdürülebilir olması
+                için çeşitli tedavilere ihtiyaç duyulur.
+            </p>
+            <p>
+                Tedavilerde dişlerin sağlığı için diş dokularını maksimum oranda koruyan işlemlerin tercih edilmesinde
+                fayda vardır. Ortodontik tedavi uygulamaları bu kapsamda ön plana çıkan işlemlerdir. Özellikle klasik
+                ortodonti kapsamında yapılan uygulamalar, çapraşıklık probleminin pek çok farklı seviyesinin tedavi
+                edilmesine olanak tanıdığından sıklıkla tercih edilen işlemlerdir.
+        </div>
+
+    </section>
+
+    <section class="ortodonti-tedavi-turleri">
+        <h2 class="slider-title">Ortodonti Tedavi Türleri</h2>
+        <h3 class="slider-title1">Ortodonti tedavi türleri, diş ve çene yapısındaki bozuklukları düzeltmek için
+            uygulanan
+            farklı yöntemlerden oluşur. Metal braket, seramik (şeffaf) braket, şeffaf plak (aligner) ve lingual braket
+            gibi
+            seçenekler; hastanın estetik beklentilerine, tedavi sürecine ve diş yapısına göre tercih edilir. Bu
+            tedaviler
+            sayesinde hem sağlıklı bir çiğneme fonksiyonu sağlanır hem de daha estetik bir gülüş elde edilir.</h3>
+
+        <ul class="slider">
+            <li class="one" style="background-image:url('../public/img/ortotur1.png')">
+
+                <h1>Diş Teli <br><br>(Metal Braket) </h1>
+                <p>Diş teli tedavisinde öncelikle ortodontist tarafından detaylı bir muayene yapılır ve röntgenler ile
+                    ölçümler alınır. Bu aşamada, dişlerin hangi sırayla hareket edeceği ve tedavi süresi planlanır. Daha
+                    sonra dişlerin üzerine metal braketler yapıştırılır ve teller yerleştirilir. Her 4-6 haftada bir
+                    yapılan kontrollerde teller ayarlanarak dişler istenilen pozisyona yönlendirilir. Tedavi
+                    tamamlandığında teller çıkarılır ve dişlerin yeni konumunu koruması için retainer kullanılır. Bu
+                    süreç genellikle 12-36 ay arasında sürer.
+
+            </li>
+            <li class="two" style="background-image:url('../public/img/ortotur2.jpg')">
+
+                <h1>Şeffaf Braket <br><br>(Seramik) </h1>
+                <p>Şeffaf braket tedavisinde de öncelikle muayene ve ölçümler yapılır. Diş renginize uygun seramik
+                    braketler seçilir ve dişlerin üzerine yapıştırılır, teller takılır. Metal braket tedavisindeki gibi
+                    her 4-6 haftada kontrollerle teller ayarlanır. Tedavi tamamlandığında braketler çıkarılır ve
+                    dişlerin konumunu korumak için retainer kullanılır. Bu yöntem, metal braketlere göre daha estetik
+                    bir görünüm sunar.
+
+            </li>
+            <li class="three" style="background-image:url('../public/img/ortotur3.jpg')">
+
+                <h1>Şeffaf Plak<br><br> (Clear Aligner) </h1>
+                <p>Şeffaf plak tedavisinde dişler dijital olarak taranır ve bilgisayar programıyla plakların hareket
+                    sırası planlanır. Hastaya seri halinde üretilen şeffaf, çıkarılabilir plaklar verilir ve genellikle
+                    20-22 saat takılması gerekir. Her 1-2 haftada plak değiştirilir ve 4-6 haftada ortodontist kontrolü
+                    yapılır. Tedavi sonunda son plak uygulandıktan sonra retainer ile dişler korunur. Bu yöntem hafif ve
+                    orta çapraşıklıklar için uygundur ve estetik açıdan oldukça avantajlıdır.
+
+            </li>
+            <li class="four" style="background-image:url('../public/img/ortotur4.jpg')">
+
+                <h1>Görünmez Tel <br><br>(Lingual Braket) </h1>
+                <p>Görünmez tel tedavisinde dişlerin iç yüzeyine uygulanacak lingual braketler seçilir ve bilgisayar
+                    destekli planlamayla tedavi süreci belirlenir. Braketler dişlerin iç tarafına yapıştırılır ve teller
+                    yerleştirilir. Düzenli kontroller sırasında teller ayarlanır ve dişlerin hareketi takip edilir.
+                    Tedavi tamamlandığında teller çıkarılır ve dişleri korumak için retainer uygulanır. Bu yöntem
+                    tamamen görünmez olduğu için estetik kaygısı yüksek hastalar için idealdir.
+
+            </li>
+    </section>
+
+
+
+    <div class="wrappero">
+        <noscript>
+            <h2>Sorry, the brace color diagram needs javascript to operate.</h2>
+        </noscript>
+
+        <img src="../public/img/choppers.png" alt="teeth">
+        <div class="teeth2">
+
+            <h2>Dilediğiniz Gibi.</h2>
+            <p
+                style="font-weight: 300; font-style: normal; font-size: 0.9em; color: #293e5c; margin-top: 0.1em; line-height: 1.5em;font-size: 1.1em;">
+                Diş renginizi seçerek tamamen kendi
+            <p
+                style="font-weight: 300; font-style: normal; font-size: 0.9em; color:  #293e5c; margin-top: 0.1em; line-height: 1.5em;font-size: 1.1em;">
+                tarzınızı yaratabilirsiniz. İster doğal bir ton,
+
+            <p
+                style="font-weight: 300; font-style: normal; font-size: 0.9em; color:   #293e5c;margin-top: 0.1em; line-height: 1.5em;font-size: 1.1em;">
+                ister parlak ve çekici bir renk tercih edin.
+            </p>
+
+
+            <div class="topTeeth">
+                <span id='t01' class="topTooth small"></span>
+                <span id='t02' class="topTooth"></span>
+                <span id='t03' class="topTooth large"></span>
+                <span id='t04' class="topTooth xx-large"></span>
+                <span id='t05' class="topTooth x-large"></span>
+                <span id='t06' class="topTooth x-large"></span>
+                <span id='t07' class="topTooth"></span>
+                <span id='t08' class="topTooth small"></span>
+            </div>
+            <div class="bottomTeeth">
+                <span id='b01' class="bottomTooth semi-large"></span>
+                <span id='b02' class="bottomTooth special-large"></span>
+                <span id='b03' class="bottomTooth special-large"></span>
+                <span id='b04' class="bottomTooth large"></span>
+                <span id='b05' class="bottomTooth large"></span>
+                <span id='b06' class="bottomTooth large"></span>
+                <span id='b07' class="bottomTooth large"></span>
+                <span id='b08' class="bottomTooth semi-small"></span>
+            </div>
+        </div>
+        <div class="overlay">
+            <div class="topTeeth">
+                <span data-tooth='#t01' class="topTooth small"></span>
+                <span data-tooth='#t02' class="topTooth"></span>
+                <span data-tooth='#t03' class="topTooth large"></span>
+                <span data-tooth='#t04' class="topTooth xx-large"></span>
+                <span data-tooth='#t05' class="topTooth x-large"></span>
+                <span data-tooth='#t06' class="topTooth x-large"></span>
+                <span data-tooth='#t07' class="topTooth"></span>
+                <span data-tooth='#t08' class="topTooth small"></span>
+            </div>
+            <div class="bottomTeeth">
+                <span data-tooth='#b01' class="bottomTooth semi-large"></span>
+                <span data-tooth='#b02' class="bottomTooth special-large"></span>
+                <span data-tooth='#b03' class="bottomTooth special-large"></span>
+                <span data-tooth='#b04' class="bottomTooth large"></span>
+                <span data-tooth='#b05' class="bottomTooth large"></span>
+                <span data-tooth='#b06' class="bottomTooth large"></span>
+                <span data-tooth='#b07' class="bottomTooth large"></span>
+                <span data-tooth='#b08' class="bottomTooth semi-small"></span>
+            </div>
+        </div>
+        <div class="colors">
+            <button class="color" data-code='#82299e' data-value='amethyst'><span class="color-preview"
+                    data-pair="#82299e"></span>amethyst</button>
+            <button class="color" data-code='#00a67f' data-value='aqua'><span class="color-preview"
+                    data-pair="#00a67f"></span>aqua</button>
+            <button class="color" data-code='#00a4e0' data-value='azure'><span class="color-preview"
+                    data-pair="#00a4e0"></span>azure</button>
+            <button class="color" data-code='#000000' data-value='black'><span class="color-preview"
+                    data-pair="#000000"></span>black</button>
+            <button class="color" data-code='#0014cd' data-value='blue'><span class="color-preview"
+                    data-pair="#0014cd"></span>blue</button>
+            <button class="color" data-code='#8e4d00' data-value='brown'><span class="color-preview"
+                    data-pair="#8e4d00"></span>brown</button>
+            <button class="color" data-code='#0061ff' data-value='cobalt_blue'><span class="color-preview"
+                    data-pair="#0061ff"></span>cobalt blue</button>
+            <button class="color" data-code='#c77358' data-value='copper'><span class="color-preview"
+                    data-pair="#c77358"></span>copper</button>
+            <button class="color" data-code='#6f6d6c' data-value='dark_gray'><span class="color-preview"
+                    data-pair="#6f6d6c"></span>dark gray</button>
+            <button class="color" data-code='#0d6732' data-value='dark_green'><span class="color-preview"
+                    data-pair="#0d6732"></span>dark green</button>
+            <button class="color" data-code='#31a300' data-value='emerald'><span class="color-preview"
+                    data-pair="#31a300"></span>emerald</button>
+            <button class="color" data-code='#ff007a' data-value='fuchsia'><span class="color-preview"
+                    data-pair="#ff007a"></span>fuchsia</button>
+            <button class="color" data-code='#fff9cb' data-value='glow'><span class="color-preview"
+                    data-pair="#fff9cb"></span>glow</button>
+            <button class="color" data-code='#4682ff' data-value='glow_blue'><span class="color-preview"
+                    data-pair="#4682ff"></span>glow blue</button>
+            <button class="color" data-code='#afff65' data-value='glow_green'><span class="color-preview"
+                    data-pair="#afff65"></span>glow green</button>
+            <button class="color" data-code='#ffd842' data-value='glow_orange'><span class="color-preview"
+                    data-pair="#ffd842"></span>glow orange</button>
+            <button class="color" data-code='#fc82dc' data-value='glow_purple'><span class="color-preview"
+                    data-pair="#fc82dc"></span>glow purple</button>
+            <button class="color" data-code='#ff7571' data-value='glow_red'><span class="color-preview"
+                    data-pair="#ff7571"></span>glow red</button>
+            <button class="color" data-code='#e3ad00' data-value='gold'><span class="color-preview"
+                    data-pair="#e3ad00"></span>gold</button>
+            <button class="color" data-code='#3bcc00' data-value='green'><span class="color-preview"
+                    data-pair="#3bcc00"></span>green</button>
+            <button class="color" data-code='#ff44bb' data-value='hot_pink'><span class="color-preview"
+                    data-pair="#ff44bb"></span>hot pink</button>
+            <button class="color" data-code='#009058' data-value='jade'><span class="color-preview"
+                    data-pair="#009058"></span>jade</button>
+            <button class="color" data-code='#d55eff' data-value='lavender'><span class="color-preview"
+                    data-pair="#d55eff"></span>lavender</button>
+            <button class="color" data-code='#54a9f2' data-value='light_blue'><span class="color-preview"
+                    data-pair="#54a9f2"></span>light blue</button>
+            <button class="color" data-code='#c1c1c1' data-value='light_gray'><span class="color-preview"
+                    data-pair="#c1c1c1"></span>light gray</button>
+            <button class="color" data-code='#8aea97' data-value='light_green'><span class="color-preview"
+                    data-pair="#8aea97"></span>light green</button>
+            <button class="color" data-code='#fa95eb' data-value='light_pink'><span class="color-preview"
+                    data-pair="#fa95eb"></span>light pink</button>
+            <button class="color" data-code='#ffffa5' data-value='light_yellow'><span class="color-preview"
+                    data-pair="#ffffa5"></span>light yellow</button>
+            <button class="color" data-code='#ad0048' data-value='maroon'><span class="color-preview"
+                    data-pair="#ad0048"></span>maroon</button>
+            <button class="color" data-code='#00007c' data-value='navy_blue'><span class="color-preview"
+                    data-pair="#00007c"></span>navy blue</button>
+            <button class="color" data-code='#007587' data-value='ocean_green'><span class="color-preview"
+                    data-pair="#007587"></span>ocean green</button>
+            <button class="color" data-code='#ff5c00' data-value='orange'><span class="color-preview"
+                    data-pair="#ff5c00"></span>orange</button>
+            <button class="color" data-code='#9c9c9c' data-value='platinum'><span class="color-preview"
+                    data-pair="#9c9c9c"></span>platinum</button>
+            <button class="color" data-code='#9800ec' data-value='purple'><span class="color-preview"
+                    data-pair="#9800ec"></span>purple</button>
+            <button class="color" data-code='#f4000d' data-value='red'><span class="color-preview"
+                    data-pair="#f4000d"></span>red</button>
+            <button class="color" data-code='#2400cf' data-value='sapphire'><span class="color-preview"
+                    data-pair="#2400cf"></span>sapphire</button>
+            <button class="color" data-code='#bbcfd7' data-value='silver'><span class="color-preview"
+                    data-pair="#bbcfd7"></span>silver</button>
+            <button class="color" data-code='#a6908a' data-value='smoke'><span class="color-preview"
+                    data-pair="#a6908a"></span>smoke</button>
+            <button class="color" data-code='#5dee70' data-value='spring_green'><span class="color-preview"
+                    data-pair="#5dee70"></span>spring green</button>
+            <button class="color" data-code='#00beab' data-value='teal'><span class="color-preview"
+                    data-pair="#00beab"></span>teal</button>
+            <button class="color" data-code='#f9e69a' data-value='tooth'><span class="color-preview"
+                    data-pair="#f9e69a"></span>tooth</button>
+            <button class="color" data-code='#6c00d1' data-value='violet'><span class="color-preview"
+                    data-pair="#6c00d1"></span>violet</button>
+            <button class="color" data-code='#ffffff' data-value='white'><span class="color-preview"
+                    data-pair="#ffffff"></span>white</button>
+            <button class="color" data-code='#fffe00' data-value='yellow'><span class="color-preview"
+                    data-pair="#fffe00"></span>yellow</button>
+        </div>
+        <div class="controls">
+            <label for="controls">Select All</label><input name="controls" type="radio" value="all">
+            <label for="controls">Selected Color: </label><span id="currentColor"></span>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+    <div style="text-align: center; font-size: 39px; color: #346290; font-weight: bold;">
+        Ortodonti Sık Sorulan Sorular
+    </div>
+
+    <br>
+    <br>
+    <br>
+
+    <div class="content">
+
+        <div class="faq-item">
+            <input type="checkbox" id="question1" class="questions">
+            <label for="question1" class="question">
+                <span class="plus">+</span>
+                Diş teli taktırmak kaç yaşında uygundur?
+            </label>
+            <div class="answers">
+                Genellikle çocuklarda 7-14 yaş arası ortodontik müdahale daha etkili olur, ancak yetişkinlerde de diş
+                teli uygulanabilir. Yaş, tedavi süresini ve yöntemleri etkileyebilir.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <input type="checkbox" id="question2" class="questions">
+            <label for="question2" class="question">
+                <span class="plus">+</span>
+                Ortodontik tedavi ne kadar sürer?
+            </label>
+            <div class="answers">
+                Tedavi süresi dişlerin durumuna bağlı olarak değişir, genellikle 12-36 ay arasında sürer. Bazı basit
+                vakalarda 6 ay kadar kısa sürebilir.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <input type="checkbox" id="question3" class="questions">
+            <label for="question3" class="question">
+                <span class="plus">+</span>
+                Diş teli takarken ağrı olur mu?
+            </label>
+            <div class="answers">
+                Diş teli takıldıktan sonra ilk birkaç gün hafif ağrı veya baskı hissi olabilir. Bu normaldir ve
+                genellikle birkaç gün içinde geçer. Ağrıyı azaltmak için yumuşak gıdalar yemek ve gerekirse hekimin
+                önerdiği ağrı kesici kullanılabilir.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <input type="checkbox" id="question4" class="questions">
+            <label for="question4" class="question">
+                <span class="plus">+</span>
+                Diş teli takarken nelere dikkat etmek gerekir?
+            </label>
+            <div class="answers">
+                Sert ve yapışkan yiyeceklerden kaçınmak (çikolata, sakız, sert kuruyemiş)<br>
+                Dişleri düzenli ve doğru şekilde fırçalamak<br>
+                Rutin kontrolleri aksatmamak<br>
+                Diş ipi ve özel fırçalar kullanmak
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <input type="checkbox" id="question5" class="questions">
+            <label for="question5" class="question">
+                <span class="plus">+</span>
+                Tedavi bittikten sonra dişler tekrar bozulur mu?
+            </label>
+            <div class="answers">
+                Dişlerin eski konumuna dönmesini önlemek için genellikle tedavi sonrası pekiştirme (retainer)
+                kullanılır. Retainer kullanımı uzun süreli korunmayı sağlar; aksi takdirde dişler zamanla kayabilir.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <input type="checkbox" id="question6" class="questions">
+            <label for="question6" class="question">
+                <span class="plus">+</span>
+                Ortodontik tedavi sırasında ağız hijyeti neden önemli?
+            </label>
+            <div class="answers">
+                Diş telleri ve apareyler temizlenmediğinde diş çürümesi ve diş eti sorunları ortaya çıkabilir. Düzenli
+                fırçalama ve diş ipi kullanımı tedavi başarısı için kritik öneme sahiptir.
+            </div>
+        </div>
+
+    </div>
+
+
+    <div style="height: 200px;"></div>
+
+
+
+
+
+    <div class="pg-footer">
+        <footer class="footer">
+            <svg class="footer-wave-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 100"
+                preserveAspectRatio="none">
+                <path class="footer-wave-path"
+                    d="M851.8,100c125,0,288.3-45,348.2-64V0H0v44c3.7-1,7.3-1.9,11-2.9C80.7,22,151.7,10.8,223.5,6.3C276.7,2.9,330,4,383,9.8 c52.2,5.7,103.3,16.2,153.4,32.8C623.9,71.3,726.8,100,851.8,100z">
+                </path>
+            </svg>
+
+            <div class="footer-content">
+
+                <div class="footer-content-column">
+                    <div class="footer-logo">
+                        <a class="footer-logo-link" href="#">
+                            <img src="../public/img/logo.png" alt="Logo" class="footer-logo-img">
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-content-column">
+                    <div class="footer-menu">
+                        <h2 class="footer-menu-name">Kliniğimiz</h2>
+                        <ul class="footer-menu-list">
+                            <li><a href="#">Diş Bülteni</a></li>
+                            <li><a href="#">Kadro</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-menu">
+                        <h2 class="footer-menu-name">Legal</h2>
+                        <ul class="footer-menu-list">
+                            <li><a href="#">Gizlilik Hakkı</a></li>
+                            <li><a href="#">Kullanım Hakkı</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="footer-content-column">
+                    <div class="footer-call-to-action">
+                        <h2 class="footer-call-to-action-title">İletişime Geçin</h2>
+                        <a class="footer-call-to-action-button" href="#">Randevu Alın</a>
+                    </div>
+                    <div class="footer-call-to-action">
+                        <h2 class="footer-call-to-action-title">Bizi Arayın</h2>
+                        <p><a class="footer-call-to-action-link" href="tel:02164553922">0216 455 39 22</a></p>
+                    </div>
+                </div>
+
+                <div class="footer-content-column">
+                    <div class="footer-social-links">
+                        <a class="footer-social-link" href="https://instagram.com/" target="_blank">Instagram</a>
+                        <a class="footer-social-link" href="#">Twitter</a>
+                        <a class="footer-social-link" href="#">Youtube</a>
+                        <a class="footer-social-link" href="#">WhatsApp</a>
+                    </div>
+                </div>
+
+            </div>
+
+
+
+
+
+            <div class="footer-copyright">
+                <p>©2025 | Designed By: Beyza Koç | All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+
+
+    <!-- Lenis JS -->
+
+    <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.23/bundled/lenis.min.js"></script>
+    <!-- Three.js r146 + GLTFLoader -->
+    <script src="https://cdn.jsdelivr.net/npm/three@0.146.0/build/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.146.0/examples/js/loaders/GLTFLoader.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/examples/js/controls/OrbitControls.js"></script>
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <!-- Site JS -->
+    <script src="../public/js/topbar.js"></script>
+    <script src="../public/js/enter.js"></script>
+    <script src="../public/js/teeth3d.js"></script>
+    <script src="../public/js/sayac.js"></script>
+    <script src="../public/js/typing.js"></script>
+    <script src="../public/js/hizmetler.js"></script>
+
+
+    <script src="../public/js/beforeafter.js"></script>
+    <script src="../public/js/slider.js"></script>
+    <script src="../public/js/slider.js"></script>
+    <script src="../public/js/pedohizmet.js"></script>
+    <script src="../public/js/parallax.js"></script>
+    <script src="../public/js/implantdetay.js"></script>
+
+    <script src="../public/js/ortotur.js"></script>
+    <script src="../public/js/ortotel.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../public/css/index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <title>OralDentist</title>
+    <style>
+        body,
+        html {
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+        }
+
+        section {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+
+        #canvas3d {
+            width: 100%;
+            height: 500px;
+            display: block;
+        }
+
+        .section-heading {
+            font-size: 2.5rem;
+            margin-top: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Topbar -->
+    <div class="topbar" id="topbar">
+        <div class="wrapper">
+            <div class="left">
+                <a href="../index.html">ANA SAYFA</a>
+
+                <!-- Hizmetler Dropdown -->
+                <div class="dropdown">
+                    <a href="#services" class="dropbtn">HİZMETLER</a>
+                    <div class="dropdown-content">
+                        <a href="pedodonti.html">Pedodonti</a>
+
+                        <a href="implant.html">İmplant</a>
+                        <a href="ortodonti.html">Ortodonti</a>
+                        <a href="endodonti.html">Endodonti</a>
+                        <a href="estetik.html">Diş Estetiği</a>
+                        <a href="periodonti.html">Periodonti</a>
+                        <a href="cene.html">Çene Cerrahisi</a>
+                    </div>
+                </div>
+            </div>
+            <div class="center">
+                <img src="../public/img/logo.png" alt="logo">
+            </div>
+            <div class="right">
+                <a href="../index.html#team">KADRO</a>
+                <a href="contact.html">İLETİŞİM</a>
+            </div>
+        </div>
+    </div>
+    <button class="menu-toggle" id="menuToggle">
+        <i class="fa-solid fa-bars"></i>
+    </button>
+
+
+    <section id="ortodonti-anim">
+
+        <div class="intro-text">
+            <h2>Çocuk Diş Hekimliği</h2>
+
+            <h3>Pedodonti
+
+            </h3>
+            <p>
+                Bir kişinin erişkinlik dönemine sağlıklı bir şekilde ulaşabilmesi için çocukluk döneminden itibaren
+                sağlık durumunun oluşturulması ve korunması oldukça önemlidir.
+                Ağız ve diş sağlığında yaşamın erken döneminde gözlenen bozulmalar uygun zamanda tedavi edilmediğinde
+                hem kişinin ağız gelişiminde hem de beslenme fonksiyonunu sürdürmesinde negatif etkiler oluşturabilir.
+            </p>
+            <p>
+                Bu nedenle çocukluk döneminde düzenli diş hekimi kontrolleri, doğru ağız hijyeni alışkanlıklarının
+                kazandırılması ve sağlıklı beslenme alışkanlıklarının desteklenmesi büyük önem taşır. Erken yaşta
+                edinilen bu alışkanlıklar, ilerleyen yıllarda oluşabilecek diş çürükleri, diş eti hastalıkları ve
+                ortodontik problemleri önlemede kritik bir rol oynar.
+            </p>
+        </div>
+
+
+        <div class="face">
+            <div class="ears left"></div>
+            <div class="ears right"></div>
+            <div class="nose"></div>
+            <line class="upLine left"></line>
+            <line class="upLine right"></line>
+            <div class="chin"></div>
+            <div class="mouth" id="mouth">
+                <div class="tongue"></div>
+                <ol class="teeth">
+                    <li></li>
+                    <li></li>
+                    <li></li>
+                    <li></li>
+                    <li></li>
+                    <li></li>
+                    <li></li>
+                    <li></li>
+                    <li></li>
+                    <li></li>
+                    <li></li>
+                    <li></li>
+                </ol>
+                <ol class="ortho" id="ortho">
+                    <li></li>
+                    <li></li>
+                    <li></li>
+                    <li></li>
+                    <li></li>
+                    <li></li>
+                    <li></li>
+                    <li></li>
+                    <li></li>
+                    <li></li>
+                    <li></li>
+                    <li></li>
+                    <li class="hook"></li>
+                </ol>
+            </div>
+        </div>
+        <div class="neck"></div>
+        <div class="oclusions"></div>
+    </section>
+
+
+
+
+    <div class="main3"></div>
+
+
+
+
+
+    <!-- Container -->
+    <div class="endodontivideo-container">
+        <!-- SOL: Video -->
+        <div class="video-aream">
+            <video autoplay muted loop playsinline>
+                <source src="../public/img/pedo.mov" type="video/mp4">
+                Tarayıcınız video etiketini desteklemiyor.
+            </video>
+        </div>
+
+        <!-- SAĞ: Yazı Alanı -->
+        <div class="endodonti-text">
+
+            <h2>Pedodonti Alanındaki Tedaviler Kimler Tarafından Yapılır?
+            </h2>
+            <p>
+                Pedodonti alanındaki tedavileri üstlenen diş hekimleri pedodontist ya da çocuk diş hekimi olarak
+                adlandırılır. Çocuk diş hekimleri, diş hekimliği fakültelerinde 5 yıl süren lisans eğitimlerini
+                bitirdikten sonra pedodonti anabilim dalında doktora ya da uzmanlık eğitimini tamamlamış hekimlerdir.
+                Pedodontistler, uzmanlık ya da doktora eğitimleri sırasında çocuklarda yapılan tedavi uygulamaları,
+                çocukların fizyolojik ve psikolojik gelişimleri hakkında daha detaylı bilgi edinirler. Eğitimlerinin
+                kazandırdığı deneyimler ile birlikte çocukların psikolojik ve fizyolojik gelişimine uygun tedavi
+                uygulamalarını daha sağlıklı bir şekilde saptayabilirler.
+            </p>
+            <h3>Pedodonti Uygulamaları Kapsamında Çocuk Diş Hekimleri Ne Yapar?</h3>
+            <p>
+                Çocuğun ağız, diş bakımı için farklı dönemde ihtiyaç duyduğu uygulamaları hem aileyle hem de çocuklarla
+                paylaşır.
+
+                Çocuğun beslenme alışkanlıklarının ağız, diş sağlığına uyumlu olacak şekilde düzenlenmesi için
+                önerilerde bulunur.
+
+                Çocukların yaşlarına uygun olarak iletişim kurar ve hekime güven duygusunun gelişmesini sağlayarak diş
+                hekimi korkusu problemlerinin oluşmasını önler.
+            </p>
+        </div>
+    </div>
+
+
+    <div style="height: 130px;"></div>
+
+    <!-- SAĞ: Yazı Alanı -->
+    <div class="endodontim-text2">
+        <img class="img-right" src="../public/img/bebe2.jpg" alt="İmplant Uygulamaları">
+
+        <h2>Çocuklarda Çürük Gelişimi Neden Daha Hızlı İlerler?
+        </h2>
+        <p>
+            Çocukluğun erken dönemlerinde ağızda bulunan süt dişlerinin sertlik ve dayanıklılık özellikleri sürekli
+            dişler kadar fazla değildir. Çocukluğun ilerleyen dönemlerinde süren sürekli dişler ise gelişim ve
+            mineralizasyon süreçlerinin devam etmesi nedeniyle erişkinlik döneminde gözlenen dayanıklılık özelliklerini
+            göstermez.
+
+            Bu etkenler çocukluk döneminde dişlerin daha geçirgen olmasına ve dış etkenlerden daha hızlı etkilenmesine
+            neden olur. Bunun yanı sıra, çocukların beslenme alışkanlıkları da genellikle erişkinlerden farklıdır. Bu
+            dönemde karbonhidrat ve şeker içerikli besinler daha sıklıkla tüketildiğinden çürük gelişiminde rol alan
+            bakterilerin sayılarının artması ve bölgede tutulum göstermesi kolaylaşır.
+
+
+        </p>
+        <br>
+        <img class="img-right" src="../public/img/bebe.jpg" alt="İmplant Uygulamaları">
+
+        <h3>Pedodonti Alanında Uzman Bir Hekime Ne Zaman Gidilmelidir?</h3>
+        <p>
+            Çocuğun ilk muayenesinin yapılması için en ideal zaman ilk dişin sürdüğü dönemdir. Takip eden süreçte ise
+            diş hekimi aksi bir öneride bulunmadığı sürece 6 ayda bir olacak şekilde rutin muayenelerin planlanması
+            çocuğun ağız sağlığının korunması açısından önemlidir.
+        </p>
+        <br>
+
+        <h3>Çocuklarda Çürük Gelişimini Önlemede Etkili Koruyucu Uygulamalar Nelerdir?</h3>
+        <p>
+            Pedodonti uygulamaları kapsamında koruyucu tedavi işlemleri flor ve fissür örtücü uygulamaları olarak ikiye
+            ayrılır. Bu uygulamalar çocukların gelişim süreçlerinde ağız ve diş sağlığının korunmasını zorlaştıracak
+            özelliklerin<br> düzenlenmesine izin vererek çürük gelişme riskini minimuma indirir.
+        </p>
+        <br><br><br>
+    </div>
+    </div>
+
+
+
+
+
+
+
+    <section class="last">
+        <a href="contact.html">İLETİŞİM</a>
+
+        <img src="../public/img/pedobitis.jpg" alt="bitis">
+        <div class="overlay-text">
+            <h2>Pedodonti hizmetlerimizden yararlanmak için tıklayın.</h2>
+        </div>
+        </a>
+    </section>
+
+
+
+
+
+    <div class="pg-footer">
+        <footer class="footer">
+            <svg class="footer-wave-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 100"
+                preserveAspectRatio="none">
+                <path class="footer-wave-path"
+                    d="M851.8,100c125,0,288.3-45,348.2-64V0H0v44c3.7-1,7.3-1.9,11-2.9C80.7,22,151.7,10.8,223.5,6.3C276.7,2.9,330,4,383,9.8 c52.2,5.7,103.3,16.2,153.4,32.8C623.9,71.3,726.8,100,851.8,100z">
+                </path>
+            </svg>
+
+            <div class="footer-content">
+
+                <div class="footer-content-column">
+                    <div class="footer-logo">
+                        <a class="footer-logo-link" href="#">
+                            <img src="../public/img/logo.png" alt="Logo" class="footer-logo-img">
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-content-column">
+                    <div class="footer-menu">
+                        <h2 class="footer-menu-name">Kliniğimiz</h2>
+                        <ul class="footer-menu-list">
+                            <li><a href="#">Diş Bülteni</a></li>
+                            <li><a href="#">Kadro</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-menu">
+                        <h2 class="footer-menu-name">Legal</h2>
+                        <ul class="footer-menu-list">
+                            <li><a href="#">Gizlilik Hakkı</a></li>
+                            <li><a href="#">Kullanım Hakkı</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="footer-content-column">
+                    <div class="footer-call-to-action">
+                        <h2 class="footer-call-to-action-title">İletişime Geçin</h2>
+                        <a class="footer-call-to-action-button" href="#">Randevu Alın</a>
+                    </div>
+                    <div class="footer-call-to-action">
+                        <h2 class="footer-call-to-action-title">Bizi Arayın</h2>
+                        <p><a class="footer-call-to-action-link" href="tel:02164553922">0216 455 39 22</a></p>
+                    </div>
+                </div>
+
+                <div class="footer-content-column">
+                    <div class="footer-social-links">
+                        <a class="footer-social-link" href="https://instagram.com/" target="_blank">Instagram</a>
+                        <a class="footer-social-link" href="#">Twitter</a>
+                        <a class="footer-social-link" href="#">Youtube</a>
+                        <a class="footer-social-link" href="#">WhatsApp</a>
+                    </div>
+                </div>
+
+            </div>
+
+
+
+
+
+            <div class="footer-copyright">
+                <p>©2025 | Designed By: Beyza Koç | All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+
+
+
+
+
+
+
+
+    <!-- Lenis JS -->
+    <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.23/bundled/lenis.min.js"></script>
+    <!-- Three.js r146 + GLTFLoader -->
+    <script src="https://cdn.jsdelivr.net/npm/three@0.146.0/build/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.146.0/examples/js/loaders/GLTFLoader.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/examples/js/controls/OrbitControls.js"></script>
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <!-- Site JS -->
+    <script src="../public/js/topbar.js"></script>
+    <script src="../public/js/enter.js"></script>
+    <script src="../public/js/teeth3d.js"></script>
+    <script src="../public/js/sayac.js"></script>
+    <script src="../public/js/typing.js"></script>
+    <script src="../public/js/hizmetler.js"></script>
+
+
+    <script src="../public/js/beforeafter.js"></script>
+    <script src="../public/js/slider.js"></script>
+    <script src="../public/js/slider.js"></script>
+    <script src="../public/js/pedohizmet.js"></script>
+
+</body>
+
+</html>

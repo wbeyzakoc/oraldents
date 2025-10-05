@@ -1,0 +1,70 @@
+.centerplease {
+    text-align: center;
+    /* Başlığı ortala */
+    font-size: 10px;
+    margin: 20px auto;
+    /* Üstten ve alttan boşluk, otomatik yatay ortalama */
+}
+
+/* İçerik ortalama */
+.content {
+    max-width: 900px;
+    /* Accordion genişliği */
+    margin: 0 auto;
+    /* Ortala */
+}
+
+/*Question*/
+.question {
+    position: relative;
+    background: #f9f9f9;
+    margin: 0;
+    padding: 10px 10px 10px 50px;
+    display: block;
+    width: 100%;
+    cursor: pointer;
+}
+
+/*Answer*/
+.answers {
+    padding: 0px 15px;
+    margin: 5px 0;
+    width: 100% !important;
+    height: 0;
+    overflow: hidden;
+    z-index: -1;
+    position: relative;
+    opacity: 0;
+    transition: .3s ease;
+}
+
+.questions:checked~.answers {
+    height: auto;
+    opacity: 1;
+    padding: 50px;
+}
+
+/*FAQ Toggle*/
+.plus {
+    position: absolute;
+    left: 15px;
+    /* soldan boşluk */
+    top: 50%;
+    /* dikey ortala */
+    transform: translateY(-50%);
+    /* tam ortalamak için */
+    font-size: 24px;
+    transition: transform 0.4s ease;
+    display: inline-block;
+    line-height: 1;
+    /* Artı işaretinin yüksekliğini normalleştir */
+}
+
+
+.questions:checked~.plus {
+    transform: rotate(45deg);
+}
+
+.questions {
+    display: none;
+}

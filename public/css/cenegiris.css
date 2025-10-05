@@ -1,0 +1,14 @@
+.mainc {
+    height: 100vh;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    background-image: url('../img/cenegecis.jpg');
+    /*	background-image: url(../images/11.jpg);  */
+    background-repeat: no-repeat;
+    background-size: cover;
+    /*	background-position: top right;  */
+    background-position: center center;
+    background-attachment: fixed;
+
+}

@@ -1,0 +1,183 @@
+.cekim-section .dis-sahne {
+  position: relative;
+  width: 100%;
+  max-width: 700px;
+  /* sahne genişliği */
+  margin: 40px auto 0;
+  height: 400px;
+  /* sabit yükseklik ver, resimler rahat hizalansın */
+  overflow: visible;
+}
+
+
+.cekim-section .dis-sahne img {
+  display: block;
+  user-select: none;
+  pointer-events: none;
+}
+
+
+.cekim-section .damak-img {
+  position: absolute;
+  right: 0px;
+  bottom: -100px;
+  z-index: 1;
+  width: 950%;
+
+  height: auto;
+  transform: translate(10%, 10%);
+
+
+  border-radius: 70px;
+
+}
+
+
+.cekim-section .curuk-img {
+  position: absolute;
+  right: -50px;
+  bottom: -300px;
+  z-index: 2;
+  width: 1300%;
+
+  height: auto;
+  transform-origin: 50% 100%;
+  transform: translateX(0);
+  transition: transform 0.15s ease-out;
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cekim-section .curuk-img {
+    transition: none !important;
+  }
+}
+
+
+
+
+.sinusgra-section {
+  padding: 48px 0;
+
+}
+
+.sinusgra-container {
+  display: flex;
+  gap: 32px;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.sinusgra-images {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  left: -20px;
+  flex: 1 1 420px;
+  align-items: center;
+}
+
+.sinusgra-images img {
+  display: block;
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, .08);
+  transform: translateY(10px);
+  opacity: 0;
+  animation: fadeUp .6s ease-out forwards;
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+/* İkinci görsel biraz gecikmeli gelsin */
+.sinusgra-images img:nth-child(2) {
+  animation-delay: .12s;
+}
+
+/* Hover ile hafif yakınlaşma */
+.sinusgra-images img:hover {
+  transform: translateY(0) scale(1.03);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, .12);
+}
+
+@keyframes fadeUp {
+  from {
+    transform: translateY(16px);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.sinusgra {
+  flex: 1 1 520px;
+  max-width: 600px;
+}
+
+.sinusgra p {
+  line-height: 1.75;
+  margin-bottom: 16px;
+  color: #2b2b2b;
+  font-size: 17px;
+}
+
+.sinusgra h5 {
+  color: #3780ae;
+  margin-bottom: 6px;
+  font-size: 14px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+.sinusgra h2 {
+  font-size: 30px;
+  margin-bottom: 16px;
+  color: #285a79;
+
+}
+
+/* Mobil uyarlamalar */
+@media (max-width: 992px) {
+  .sinusgra-container {
+    gap: 24px;
+  }
+
+  .sinusgra h2 {
+    font-size: 26px;
+  }
+}
+
+@media (max-width: 768px) {
+  .sinusgra-container {
+    flex-direction: column;
+    gap: 18px;
+    align-items: stretch;
+  }
+
+  /* İkinci resmi gizleme kuralınızı korudum */
+  .sinusgra-images img:nth-child(2) {
+    display: none;
+  }
+
+  .sinusgra-images img {
+    max-width: 100%;
+  }
+}
+
+/* Hareket hassasiyeti */
+@media (prefers-reduced-motion: reduce) {
+  .sinusgra-images img {
+    animation: none !important;
+    transform: none !important;
+    transition: none !important;
+    opacity: 1 !important;
+  }
+}

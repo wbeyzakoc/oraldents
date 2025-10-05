@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../public/css/index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <title>OralDentist</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <style>
+        body,
+        html {
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+        }
+
+        section {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+
+        #canvas3d {
+            width: 100%;
+            height: 500px;
+            display: block;
+        }
+
+        .section-heading {
+            font-size: 2.5rem;
+            margin-top: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Topbar -->
+    <div class="topbar" id="topbar">
+        <div class="wrapper">
+            <div class="left">
+                <a href="../index.html">ANA SAYFA</a>
+
+                <!-- Hizmetler Dropdown -->
+                <div class="dropdown">
+                    <a href="#services" class="dropbtn">HİZMETLER</a>
+                    <div class="dropdown-content">
+                        <a href="pedodonti.html">Pedodonti</a>
+
+                        <a href="implant.html">İmplant</a>
+                        <a href="ortodonti.html">Ortodonti</a>
+                        <a href="endodonti.html">Endodonti</a>
+                        <a href="estetik.html">Diş Estetiği</a>
+                        <a href="periodonti.html">Periodonti</a>
+                        <a href="cene.html">Çene Cerrahisi</a>
+                    </div>
+                </div>
+            </div>
+            <div class="center">
+                <img src="../public/img/logo.png" alt="logo">
+            </div>
+            <div class="right">
+                <a href="../index.html#team">KADRO</a>
+                <a href="contact.html">İLETİŞİM</a>
+            </div>
+        </div>
+    </div>
+    <button class="menu-toggle" id="menuToggle">
+        <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <section class="implant-section">
+        <!-- SOL: Before After Slider -->
+        <div class="implant-slider">
+            <div id="container" aria-label="Before and after image slider">
+                <div class="img-wrapper">
+                    <img src="../public/img/implantbefore.jpg" alt="Before">
+                </div>
+                <div class="img-wrapper">
+                    <img src="../public/img/implantafter.jpg" alt="After">
+                </div>
+                <div id="line"></div>
+                <input id="slider" type="range" min="0" max="100" value="50">
+            </div>
+        </div>
+
+        <!-- SAĞ: Yazı Alanı -->
+        <div class="implant-text">
+            <h5>İmplant</h5>
+            <h2>İmplant Diş Tedavisi</h2>
+            <p>
+                Ağız ortamının estetik ve fonksiyonel aktivitelerini başarılı bir şekilde devam ettirebilmesi için
+                dişlerin birbirleri içerisinde uyum içinde bir ark üzerinde dizilmesi önemlidir. Bu dizilim, çeşitli
+                kalıtsal hastalığa bağlı diş eksiklikleri nedeniyle düzgün bir şekilde oluşmayabilir ya da travma veya
+                enfeksiyona bağlı olarak dişin çekilmesinin ardından bozulabilir. Dişlerin eksikliği, uzun dönemde ağız
+                içerisinde kalan diğer dişlerin konum özelliklerini kaybetmelerine neden olarak ağız sağlığının
+                korunmasını zorlaştırabilir.
+            </p>
+            <p>
+                Kalan ağız ve diş dokularının sağlığının korunabilmesi, diş eksikliklerinin neden olduğu fonksiyonel ve
+                estetik problemlerin de ortadan kaldırılması amacıyla uygun bir tedavi işlemi belirlenmesi önemlidir.
+                İmplant tedavisi, çeşitli avantajlı yönleri sayesinde bu kapsamda sıklıkla tercih edilen uygulamalar
+                arasında yer alır.
+        </div>
+    </section>
+
+
+
+
+
+    <div class="main"></div>
+
+
+
+    <section class="implant-detail">
+        <div class="text">
+            <h2 class="animate-left">İmplant Diş Tedavisi Nedir?</h2>
+            <p class="animate-right">
+                İmplant tedavisi, eksik olan dişlerin bulundukları alanlarda uygun restorasyon işlemlerinin
+                uygulanabilmesi için özel bir vidanın çene kemiğine yerleştirilmesini kapsayan tedavilerdir. Yapay bir
+                kök formu oluşturan
+                özel vidalar, yerleştirildikleri bölgelerde uygulanması planlanan protezler için destek görevi görür. Bu
+                yapay diş
+                kökleri, ağız içerisindeki dokular ile uyum sağlayan titanyum elementinden yapılır.
+            </p>
+
+            <h2 class="animate-right">İmplant Diş Uygulamaları ile Hangi Diş Tedavileri Planlanabilir?</h2>
+            <p class="animate-left">
+                İmplant uygulamaları, sabit ve hareketli protezlerin ağız içerisinde desteklenebilmesi amacıyla
+                planlanır. Tek dişin neden olduğu boşluk alanlarda kuron protezinin yapılabilmesi için, sıralı birden
+                çok dişin birlikte
+                eksikliğinin gözlendiği durumlarda ise köprü protezlerinin planlanabilmesi için uygulanabilir. Tüm
+                dişlerin
+                kaybedildiği ağız içerisinde destek diş dokularının kalmadığı durumlarda yeni destek alanların
+                oluşturulmasını
+                sağlayabilir. Oluşturduğu destek ile dişsiz hastalarda sabit protez uygulamalarının yapılabilmesine izin
+                verir. Dişsiz hastalarda
+                hareketli protezlerin kullanımının tercih edildiği durumlarda ise protezin stabilizasyonunun korunmasına
+                yardımcı
+                bir yapı olarak görev alır.
+            </p>
+
+            <h2 class="animate-left">İmplant Tedavisi Hangi Durumlarda Yapılmaz?</h2>
+            <p class="animate-right">
+                Başarılı bir implant tedavisi yapılabilmesi için bölgedeki kemik dokusunun desteğinin yeterli olması
+                gereklidir. Dokuların yetersiz olduğu durumlarda implantın stabil kalabilmesi için implant
+                uygulamasından önce ek
+                tedavilerin planlanmasına ihtiyaç duyulur. Sistemik etki gösteren çeşitli hastalıkların varlığı ise
+                implant tedavisi
+                planlamalarını tümüyle engelleyebilir. Genel sağlığın korunabilmesi için kişinin mevcut sağlık durumunu
+                diş hekimiyle
+                detaylı bir şekilde paylaşması oldukça önemlidir.
+            </p>
+        </div>
+
+        <div class="images">
+            <img src="../public/img/ihasta1.png" alt="İmplant Uygulamaları">
+            <img src="../public/img/ihasta3.png" alt="">
+            <img src="../public/img/ihasta2.png" alt="İmplant Uygulamaları">
+        </div>
+    </section>
+
+
+
+    <div class="layout">
+        <!-- Sol taraf -->
+        <div class="left-side">
+            <h2>Adım Adım...</h2>
+            <div class="viewport">
+                <div class="flip-card">
+                    <div class="card-front" style="background-image:url('../public/img/isürec1.png')"></div>
+                    <div class="card-back">Bu tedavi sürecinde 1 defa işlem uygulanacaktır.</div>
+                </div>
+                <div class="flip-card">
+                    <div class="card-front" style="background-image:url('../public/img/isürec2.png')"></div>
+                    <div class="card-back">Bu tedavi 1 Saat bir süreyi kapsamaktadır.</div>
+                </div>
+                <div class="flip-card">
+                    <div class="card-front" style="background-image:url('../public/img/isürec3.png')"></div>
+                    <div class="card-back">Bu tedavide Lokal uygulanmaktadır.</div>
+                </div>
+                <div class="flip-card">
+                    <div class="card-front" style="background-image:url('../public/img/isürec4.png')"></div>
+                    <div class="card-back">Bu tedavide herhangi bir sıvı veya gıdaya hassasiyetiniz bulunmayacaktır.
+                    </div>
+                </div>
+                <div class="flip-card">
+                    <div class="card-front" style="background-image:url('../public/img/isürec5.png')"></div>
+                    <div class="card-back">Bu tedavide işe gitmenize engel bir durum bulunmamaktadır.</div>
+                </div>
+                <div class="flip-card">
+                    <div class="card-front" style="background-image:url('../public/img/isürec6.png')"></div>
+                    <div class="card-back">Bu tedavi hemen etki ettiğinden iyileşme süresi yoktur.</div>
+                </div>
+                <div class="flip-card">
+                    <div class="card-front" style="background-image:url('../public/img/isürec7.png')"></div>
+                    <div class="card-back">Bu tedavinin kalıcılığı Ömür Boyu sürmektedir.</div>
+                </div>
+                <div class="flip-card">
+                    <div class="card-front" style="background-image:url('../public/img/isürec8.png')"></div>
+                    <div class="card-back">Bu tedavinin herhangi bir yan etkisi bulunmamaktadır.</div>
+                </div>
+                <div class="flip-card">
+                    <div class="card-front" style="background-image:url('../public/img/isürec9.png')"></div>
+                    <div class="card-back">Bu tedaviden 2-3 Saat Sonra sonra yeme içmeye başlayabilirsiniz.</div>
+                </div>
+                <!-- diğer kartlar -->
+            </div>
+        </div>
+
+        <!-- Sağ taraf -->
+        <div class="right-side">
+            <h3>Tedavi Sürecimiz</h3>
+            <p>
+                <br>
+                Bu bölümde sunulan bilgiler, hastalarımıza genel bir ön bilgi niteliği taşımaktadır. Süreç hakkında
+                genel bir fikir edinmenizi sağlamak amacıyla hazırlanmıştır. Uzman hekimlerimiz tarafından yapılacak
+                detaylı muayeneler ve değerlendirmeler sonucunda, tanı, tedavi seçenekleri ve süreçle ilgili kesin ve
+                kişiye özel bilgiler tarafınıza aktarılacaktır. Her hastamızın durumu farklı olduğundan, önerilen tedavi
+                planları ve süreler de bireysel ihtiyaçlara göre şekillendirilmektedir. Bu nedenle, bu bölümde yer alan
+                bilgiler yalnızca bilgilendirme amacı taşımakta olup, kesin tedavi ve süreç bilgisi için uzman görüşü
+                alınması büyük önem arz etmektedir.
+            </p>
+        </div>
+    </div>
+
+
+    <div style="height: 100px;"></div>
+
+    <div class="pg-footer">
+        <footer class="footer">
+            <svg class="footer-wave-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 100"
+                preserveAspectRatio="none">
+                <path class="footer-wave-path"
+                    d="M851.8,100c125,0,288.3-45,348.2-64V0H0v44c3.7-1,7.3-1.9,11-2.9C80.7,22,151.7,10.8,223.5,6.3C276.7,2.9,330,4,383,9.8 c52.2,5.7,103.3,16.2,153.4,32.8C623.9,71.3,726.8,100,851.8,100z">
+                </path>
+            </svg>
+
+            <div class="footer-content">
+
+                <div class="footer-content-column">
+                    <div class="footer-logo">
+                        <a class="footer-logo-link" href="#">
+                            <img src="../public/img/logo.png" alt="Logo" class="footer-logo-img">
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-content-column">
+                    <div class="footer-menu">
+                        <h2 class="footer-menu-name">Kliniğimiz</h2>
+                        <ul class="footer-menu-list">
+                            <li><a href="#">Diş Bülteni</a></li>
+                            <li><a href="#">Kadro</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-menu">
+                        <h2 class="footer-menu-name">Legal</h2>
+                        <ul class="footer-menu-list">
+                            <li><a href="#">Gizlilik Hakkı</a></li>
+                            <li><a href="#">Kullanım Hakkı</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="footer-content-column">
+                    <div class="footer-call-to-action">
+                        <h2 class="footer-call-to-action-title">İletişime Geçin</h2>
+                        <a class="footer-call-to-action-button" href="#">Randevu Alın</a>
+                    </div>
+                    <div class="footer-call-to-action">
+                        <h2 class="footer-call-to-action-title">Bizi Arayın</h2>
+                        <p><a class="footer-call-to-action-link" href="tel:02164553922">0216 455 39 22</a></p>
+                    </div>
+                </div>
+
+                <div class="footer-content-column">
+                    <div class="footer-social-links">
+                        <a class="footer-social-link" href="https://instagram.com/" target="_blank">Instagram</a>
+                        <a class="footer-social-link" href="#">Twitter</a>
+                        <a class="footer-social-link" href="#">Youtube</a>
+                        <a class="footer-social-link" href="#">WhatsApp</a>
+                    </div>
+                </div>
+
+            </div>
+
+
+
+
+
+            <div class="footer-copyright">
+                <p>©2025 | Designed By: Beyza Koç | All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+
+
+
+    <!-- Lenis JS -->
+    <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.23/bundled/lenis.min.js"></script>
+    <!-- Three.js r146 + GLTFLoader -->
+    <script src="https://cdn.jsdelivr.net/npm/three@0.146.0/build/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.146.0/examples/js/loaders/GLTFLoader.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/examples/js/controls/OrbitControls.js"></script>
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <!-- Site JS -->
+    <script src="../public/js/topbar.js"></script>
+    <script src="../public/js/enter.js"></script>
+    <script src="../public/js/teeth3d.js"></script>
+    <script src="../public/js/sayac.js"></script>
+    <script src="../public/js/typing.js"></script>
+    <script src="../public/js/hizmetler.js"></script>
+
+
+    <script src="../public/js/beforeafter.js"></script>
+    <script src="../public/js/slider.js"></script>
+    <script src="../public/js/slider.js"></script>
+    <script src="../public/js/pedohizmet.js"></script>
+    <script src="../public/js/parallax.js"></script>
+    <script src="../public/js/implantdetay.js"></script>
+</body>
+
+</html>
